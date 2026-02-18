@@ -85,9 +85,7 @@ export default function Footer() {
 
           <div className="border-t border-gray-800 mt-16 pt-8 text-center text-gray-500 text-sm">
             <p>&copy; {new Date().getFullYear()} PORTICHAVES. Todos os direitos reservados.</p>
-            <p className="mt-2 text-sm">
-              Site desenvolvido por <a href="https://api.whatsapp.com/send/?phone=351938602478&text=Ol%C3%A1%2C%20tenho%20interesse%20em%20criar%20um%20site&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" className="text-segredo-yellow hover:text-white transition-colors">Foture Marketing</a>
-            </p>
+
           </div>
         </div>
       </div >
