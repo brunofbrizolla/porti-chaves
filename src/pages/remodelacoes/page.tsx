@@ -3,15 +3,15 @@ import ServiceContactForm from '../../components/ServiceContactForm';
 
 export default function RemodelacoesPage() {
   useEffect(() => {
-    document.title = 'Remodelações Gerais em Lisboa | Chaveiro Serralheiro';
+    document.title = 'Remodelações Gerais em Portimão | PORTICHAVES';
 
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Realizamos serviços profissionais de remodelações gerais em Lisboa, ajudando a renovar, modernizar e valorizar espaços residenciais e comerciais.');
+      metaDescription.setAttribute('content', 'Realizamos serviços profissionais de remodelações gerais em Portimão, ajudando a renovar, modernizar e valorizar espaços residenciais e comerciais.');
     } else {
       const meta = document.createElement('meta');
       meta.name = 'description';
-      meta.content = 'Realizamos serviços profissionais de remodelações gerais em Lisboa, ajudando a renovar, modernizar e valorizar espaços residenciais e comerciais.';
+      meta.content = 'Realizamos serviços profissionais de remodelações gerais em Portimão, ajudando a renovar, modernizar e valorizar espaços residenciais e comerciais.';
       document.head.appendChild(meta);
     }
   }, []);
@@ -19,14 +19,14 @@ export default function RemodelacoesPage() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Chaveiro Serralheiro - Remodelações Gerais",
-    "description": "Remodelações gerais em Lisboa. Execução de remodelações parciais ou completas em interiores e exteriores.",
+    "name": "PORTICHAVES - Remodelações Gerais",
+    "description": "Remodelações gerais em Portimão. Execução de remodelações parciais ou completas em interiores e exteriores.",
     "url": "https://chaveiroserralheiro.pt/remodelacoes",
-    "telephone": "+351965715768",
+    "telephone": "+351966054800",
     "email": "geral@chaveiroserralheiro.pt",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Lisboa",
+      "addressLocality": "Portimão",
       "addressCountry": "PT"
     },
     "serviceType": "Remodelações Gerais"
@@ -73,18 +73,18 @@ export default function RemodelacoesPage() {
                 <h1 className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight px-4" style={{ textShadow: '0 2px 10px rgba(0,0,0,0.5), 0 1px 5px rgba(0,0,0,0.3)' }}>
                   Remodelações Gerais <br className="hidden md:block" />
                   <span className="text-segredo-yellow relative inline-block">
-                    em Lisboa
+                    em Portimão
                     <svg className="absolute w-full h-3 -bottom-1 left-0 text-segredo-yellow opacity-30" viewBox="0 0 100 10" preserveAspectRatio="none">
                       <path d="M0 5 Q 50 10 100 5 L 100 0 Q 50 5 0 0 Z" fill="currentColor" />
                     </svg>
                   </span>
                 </h1>
                 <p className="text-sm sm:text-base md:text-lg lg:text-xl text-white max-w-3xl mx-auto leading-relaxed mb-6 sm:mb-10 font-semibold px-4" style={{ textShadow: '0 1px 8px rgba(0,0,0,0.5), 0 1px 4px rgba(0,0,0,0.3)' }}>
-                  Realizamos serviços profissionais de remodelações gerais em Lisboa, ajudando a renovar, modernizar e valorizar espaços residenciais e comerciais.
+                  Realizamos serviços profissionais de remodelações gerais em Portimão, ajudando a renovar, modernizar e valorizar espaços residenciais e comerciais.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-4">
                   <a
-                    href="https://wa.me/351965715768?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20Remodelações%20Gerais"
+                    href="https://wa.me/351966054800?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20Remodelações%20Gerais"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-6 sm:px-8 py-3 sm:py-4 bg-white text-segredo-yellow rounded-lg font-bold hover:bg-gray-50 transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-2 text-base sm:text-lg shadow-xl"
@@ -94,7 +94,7 @@ export default function RemodelacoesPage() {
                     <span className="sm:hidden">Orçamento Grátis</span>
                   </a>
                   <a
-                    href="tel:+351965715768"
+                    href="tel:+351966054800"
                     className="px-6 sm:px-8 py-3 sm:py-4 bg-white/10 backdrop-blur-sm text-white rounded-lg font-bold hover:bg-white/20 transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-2 border-2 border-white/30 text-base sm:text-lg"
                   >
                     <i className="ri-phone-line text-xl sm:text-2xl"></i>
@@ -111,16 +111,16 @@ export default function RemodelacoesPage() {
             <div className="max-w-4xl mx-auto">
               <div className="prose prose-lg max-w-none">
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                  Prestamos <strong>serviços profissionais</strong> de remodelações gerais em Lisboa, ajudando a renovar, modernizar e valorizar espaços residenciais e comerciais. Executamos remodelações parciais ou completas, adaptadas às necessidades de cada cliente, sempre com foco na funcionalidade, qualidade e bom acabamento.
+                  Prestamos <strong>serviços profissionais</strong> de remodelações gerais em Portimão, ajudando a renovar, modernizar e valorizar espaços residenciais e comerciais. Executamos remodelações parciais ou completas, adaptadas às necessidades de cada cliente, sempre com foco na funcionalidade, qualidade e bom acabamento.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
                   As remodelações podem incluir renovação de interiores, melhoria de espaços existentes, alterações estruturais simples e coordenação de diferentes trabalhos, como carpintaria, pintura, pavimento e eletricidade. A nossa equipa acompanha todo o processo, desde a avaliação inicial até à conclusão da obra.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                  O serviço de remodelações em Lisboa é ideal para quem pretende atualizar casas, apartamentos, lojas ou escritórios, corrigir desgastes do tempo ou adaptar os espaços a novas necessidades. Trabalhamos de forma organizada, cumprindo prazos e reduzindo ao máximo os incómodos durante a execução.
+                  O serviço de remodelações em Portimão é ideal para quem pretende atualizar casas, apartamentos, lojas ou escritórios, corrigir desgastes do tempo ou adaptar os espaços a novas necessidades. Trabalhamos de forma organizada, cumprindo prazos e reduzindo ao máximo os incómodos durante a execução.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed mb-8">
-                  Atuamos em toda a região de Lisboa, oferecendo soluções práticas, duradouras e ajustadas ao orçamento do cliente. Se procura uma empresa de confiança para remodelações gerais, conte connosco para transformar o seu espaço com profissionalismo e atenção ao detalhe.
+                  Atuamos em toda a região de Portimão, oferecendo soluções práticas, duradouras e ajustadas ao orçamento do cliente. Se procura uma empresa de confiança para remodelações gerais, conte connosco para transformar o seu espaço com profissionalismo e atenção ao detalhe.
                 </p>
               </div>
 

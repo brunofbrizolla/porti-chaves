@@ -15,9 +15,13 @@ const NotFoundPage = lazy(() => import('../pages/NotFound'));
 const AberturaPortasPage = lazy(() => import('../pages/abertura-portas/page'));
 const MudancaFechadurasPage = lazy(() => import('../pages/mudanca-fechaduras/page'));
 const ReparacaoFechadurasPage = lazy(() => import('../pages/reparacao-fechaduras/page'));
-const InstalacaoMolaPage = lazy(() => import('../pages/instalacao-mola/page'));
+const AberturaCarrosPage = lazy(() => import('../pages/abertura-carros/page'));
 const TrincoEletricosPage = lazy(() => import('../pages/trinco-eletricos/page'));
 const CilindrosPortaBlindadaPage = lazy(() => import('../pages/cilindros-porta-blindada/page'));
+
+// ...
+
+
 
 // Policy Pages
 const PrivacyPolicyPage = lazy(() => import('../pages/politica-privacidade/page'));
@@ -61,8 +65,8 @@ const routes: RouteObject[] = [
     element: <ReparacaoFechadurasPage />,
   },
   {
-    path: '/instalacao-mola',
-    element: <InstalacaoMolaPage />,
+    path: '/abertura-carros',
+    element: <AberturaCarrosPage />,
   },
   {
     path: '/trinco-eletricos',

@@ -3,7 +3,7 @@ import ServiceContactForm from '../../components/ServiceContactForm';
 
 export default function InstalacaoMolaPage() {
     useEffect(() => {
-        document.title = 'Instalação de Mola Aérea e Chão | Chaveiro Serralheiro';
+        document.title = 'Instalação de Mola Aérea e Chão | PORTICHAVES - Portimão';
         window.scrollTo(0, 0);
     }, []);
 
@@ -52,55 +52,71 @@ export default function InstalacaoMolaPage() {
     return (
         <div className="min-h-screen bg-white font-sans text-gray-900">
 
-            {/* 1. Hero Section - VoltsFlow Style (Image Right) */}
-            <section className="relative pt-24 pb-20 lg:pt-28 lg:pb-32 overflow-hidden bg-gray-50">
+            {/* 1. Hero Section - Dark Theme Remodel (Compact) */}
+            <section className="relative bg-[#111111] text-white pt-24 pb-12 lg:pt-32 lg:pb-20 overflow-hidden h-screen max-h-[900px] flex items-center">
                 <div className="container mx-auto px-6 lg:px-12">
-                    <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
-                        <div className="lg:w-1/2 z-10">
-                            <span className="text-segredo-yellow font-bold uppercase tracking-widest text-xs mb-4 block">
-                                Controle de Acesso
-                            </span>
-                            <h1 className="text-4xl lg:text-6xl font-bold leading-tight mb-6 text-segredo-black">
-                                Instalação de Mola <br />
-                                <span className="text-segredo-yellow relative inline-block">
-                                    Aérea e de Chão
-                                    <svg className="absolute w-full h-3 -bottom-1 left-0 text-segredo-yellow opacity-30" viewBox="0 0 100 10" preserveAspectRatio="none">
-                                        <path d="M0 5 Q 50 10 100 5 L 100 0 Q 50 5 0 0 Z" fill="currentColor" />
-                                    </svg>
-                                </span>
-                            </h1>
-                            <p className="text-lg text-gray-600 mb-8 max-w-lg leading-relaxed">
-                                Controle o fechamento de portas de condomínios e lojas. Segurança, conforto térmico e durabilidade num só produto.
-                            </p>
-                            <div className="flex flex-col sm:flex-row gap-4">
-                                <a
-                                    href="tel:+351965715768"
-                                    className="px-8 py-4 bg-segredo-yellow text-segredo-black font-bold uppercase tracking-widest text-sm hover:bg-segredo-yellow-hover transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 text-center rounded-sm flex items-center justify-center gap-2"
-                                >
-                                    <i className="ri-phone-fill text-lg"></i>
-                                    Pedir Orçamento
-                                </a>
-                                <a
-                                    href="https://wa.me/351965715768"
-                                    target="_blank"
-                                    rel="noreferrer"
-                                    className="px-8 py-4 bg-white border-2 border-gray-100 text-segredo-black font-bold uppercase tracking-widest text-sm hover:border-segredo-yellow hover:text-segredo-yellow transition-all shadow-sm hover:shadow-md hover:-translate-y-1 text-center rounded-sm flex items-center justify-center gap-2"
-                                >
-                                    <i className="ri-whatsapp-line text-lg"></i>
-                                    WhatsApp
-                                </a>
-                            </div>
-                        </div>
-                        <div className="lg:w-1/2 relative">
-                            <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3]">
-                                <img
-                                    src="/images/instalacao_mola_aerea_chao.webp"
-                                    alt="Instalação de Mola"
-                                    className="w-full h-full object-cover object-top transform hover:scale-105 transition-transform duration-700"
-                                />
+                    <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-16">
 
+                        {/* Left Content */}
+                        <div className="lg:w-1/2 z-10">
+                            <h1 className="text-3xl md:text-4xl lg:text-5xl font-sans font-bold leading-tight mb-4">
+                                Instalação de Mola<br />
+                                <span className="text-[#FDC800]">Aérea e de Chão</span>
+                            </h1>
+
+                            <p className="text-gray-300 text-base mb-6 max-w-lg leading-relaxed border-t border-gray-700 pt-4">
+                                <strong className="text-white">Para Condomínios e Lojas.</strong> Controle o fechamento da porta, evite batidas e melhore o conforto térmico.
+                            </p>
+
+                            <div className="flex flex-col sm:flex-row gap-3 items-center">
+                                <a href="tel:+351966054800" className="w-full sm:w-auto px-6 py-3 bg-[#FDC800] text-black font-bold uppercase tracking-widest text-xs hover:bg-yellow-400 transition-all shadow-[0_0_20px_rgba(253,200,0,0.3)] hover:shadow-[0_0_30px_rgba(253,200,0,0.5)] rounded-full flex items-center justify-center gap-2">
+                                    Pedir Orçamento <i className="ri-phone-fill text-lg"></i>
+                                </a>
+
+                                <a href="https://wa.me/351966054800" target="_blank" rel="noreferrer" className="w-full sm:w-auto px-6 py-3 bg-gray-800 text-white font-bold uppercase tracking-widest text-xs hover:bg-gray-700 transition-all border border-gray-700 rounded-full flex items-center justify-center gap-2">
+                                    <i className="ri-whatsapp-line text-lg"></i> WhatsApp
+                                </a>
+                            </div>
+
+                            <div className="mt-6 flex items-center gap-2">
+                                <div className="flex text-[#FDC800] text-xs">
+                                    <i className="ri-star-fill"></i>
+                                    <i className="ri-star-fill"></i>
+                                    <i className="ri-star-fill"></i>
+                                    <i className="ri-star-fill"></i>
+                                    <i className="ri-star-fill"></i>
+                                </div>
+                                <span className="text-gray-400 text-xs">Instalação e regulação profissional</span>
                             </div>
                         </div>
+
+                        {/* Right Image with Background Shape */}
+                        <div className="lg:w-1/2 relative flex justify-center lg:justify-end">
+                            <div className="relative w-full max-w-[380px] aspect-[4/5]">
+                                {/* Yellow Background Shape */}
+                                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] h-[110%] bg-[#FDC800] rounded-[2.5rem] rotate-6 opacity-90 z-0"></div>
+
+                                {/* Image Container */}
+                                <div className="relative z-10 w-full h-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white/5">
+                                    <img
+                                        src="/images/instalacao_mola_aerea_chao.webp"
+                                        alt="Instalação de Mola em Portimão"
+                                        className="w-full h-full object-cover object-top transform hover:scale-105 transition-transform duration-700"
+                                    />
+
+                                    {/* Floating Badge 1 - Left */}
+                                    <div className="absolute top-[20%] -left-4 bg-[#111111] p-3 rounded-xl border border-gray-700 shadow-xl animate-bounce-slow">
+                                        <i className="ri-door-open-fill text-2xl text-[#FDC800]"></i>
+                                    </div>
+
+                                    {/* Floating Badge 2 - Right */}
+                                    <div className="absolute bottom-[20%] -right-4 bg-[#111111] p-3 rounded-xl border border-gray-700 shadow-xl animate-bounce-slow delay-700">
+                                        <i className="ri-settings-4-fill text-2xl text-[#FDC800]"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
             </section>
@@ -187,9 +203,9 @@ export default function InstalacaoMolaPage() {
                     </div>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                         {[
-                            { name: "Administração Condomínio", location: "Benfica", text: "A porta da entrada já não bate com o vento. Os condóminos agradecem o silêncio." },
-                            { name: "Loja ABC", location: "Lisboa", text: "Instalação rápida e mola de qualidade. A porta agora fecha sempre suavemente." },
-                            { name: "Paulo Mendes", location: "Lumiar", text: "Resolveram o problema da porta que ficava sempre aberta. Muito bom serviço." }
+                            { name: "Administração Condomínio", location: "Alvor", text: "A porta da entrada já não bate com o vento. Os condóminos agradecem o silêncio." },
+                            { name: "Loja ABC", location: "Portimão", text: "Instalação rápida e mola de qualidade. A porta agora fecha sempre suavemente." },
+                            { name: "Paulo Mendes", location: "Lagoa", text: "Resolveram o problema da porta que ficava sempre aberta. Muito bom serviço." }
                         ].map((t, i) => (
                             <div key={i} className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
                                 <div className="flex text-segredo-yellow mb-4">

@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 
 export default function CookiePolicyPage() {
     useEffect(() => {
-        document.title = 'Política de Cookies | Chaveiro Serralheiro';
+        document.title = 'Política de Cookies | PORTICHAVES';
         window.scrollTo(0, 0);
     }, []);
 

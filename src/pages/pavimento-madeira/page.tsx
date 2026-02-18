@@ -3,15 +3,15 @@ import ServiceContactForm from '../../components/ServiceContactForm';
 
 export default function PavimentoMadeiraPage() {
     useEffect(() => {
-        document.title = 'Pavimento em Madeira em Lisboa | Chaveiro Serralheiro';
+        document.title = 'Pavimento em Madeira em Portimão | PORTICHAVES';
 
         const metaDescription = document.querySelector('meta[name="description"]');
         if (metaDescription) {
-            metaDescription.setAttribute('content', 'Somos especialistas em instalação e reparação de pavimento em madeira, flutuante e deck em Lisboa. Qualidade e acabamentos de excelência.');
+            metaDescription.setAttribute('content', 'Somos especialistas em instalação e reparação de pavimento em madeira, flutuante e deck em Portimão. Qualidade e acabamentos de excelência.');
         } else {
             const meta = document.createElement('meta');
             meta.name = 'description';
-            meta.content = 'Somos especialistas em instalação e reparação de pavimento em madeira, flutuante e deck em Lisboa. Qualidade e acabamentos de excelência.';
+            meta.content = 'Somos especialistas em instalação e reparação de pavimento em madeira, flutuante e deck em Portimão. Qualidade e acabamentos de excelência.';
             document.head.appendChild(meta);
         }
     }, []);
@@ -19,14 +19,14 @@ export default function PavimentoMadeiraPage() {
     const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": "Chaveiro Serralheiro - Pavimento em Madeira",
-        "description": "Serviços de instalação de pavimento em madeira em Lisboa. Flutuante, parquet, deck e madeira maciça.",
+        "name": "PORTICHAVES - Pavimento em Madeira",
+        "description": "Serviços de instalação de pavimento em madeira em Portimão. Flutuante, parquet, deck e madeira maciça.",
         "url": "https://chaveiroserralheiro.pt/pavimento-madeira",
-        "telephone": "+351965715768",
+        "telephone": "+351966054800",
         "email": "geral@chaveiroserralheiro.pt",
         "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Lisboa",
+            "addressLocality": "Portimão",
             "addressCountry": "PT"
         },
         "serviceType": "Carpintaria, Pavimentos"
@@ -74,7 +74,7 @@ export default function PavimentoMadeiraPage() {
                                 <h1 className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight px-4" style={{ textShadow: '0 2px 10px rgba(0,0,0,0.5), 0 1px 5px rgba(0,0,0,0.3)' }}>
                                     Pavimento em Madeira <br className="hidden md:block" />
                                     <span className="text-segredo-yellow relative inline-block">
-                                        em Lisboa
+                                        em Portimão
                                         <svg className="absolute w-full h-3 -bottom-1 left-0 text-segredo-yellow opacity-30" viewBox="0 0 100 10" preserveAspectRatio="none">
                                             <path d="M0 5 Q 50 10 100 5 L 100 0 Q 50 5 0 0 Z" fill="currentColor" />
                                         </svg>
@@ -85,7 +85,7 @@ export default function PavimentoMadeiraPage() {
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-4">
                                     <a
-                                        href="https://wa.me/351965715768?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20Pavimento%20em%20Madeira"
+                                        href="https://wa.me/351966054800?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20Pavimento%20em%20Madeira"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="px-6 sm:px-8 py-3 sm:py-4 bg-white text-segredo-yellow rounded-lg font-bold hover:bg-gray-50 transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-2 text-base sm:text-lg shadow-xl"
@@ -95,7 +95,7 @@ export default function PavimentoMadeiraPage() {
                                         <span className="sm:hidden">Orçamento Grátis</span>
                                     </a>
                                     <a
-                                        href="tel:+351965715768"
+                                        href="tel:+351966054800"
                                         className="px-6 sm:px-8 py-3 sm:py-4 bg-white/10 backdrop-blur-sm text-white rounded-lg font-bold hover:bg-white/20 transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-2 border-2 border-white/30 text-base sm:text-lg"
                                     >
                                         <i className="ri-phone-line text-xl sm:text-2xl"></i>
@@ -113,7 +113,7 @@ export default function PavimentoMadeiraPage() {
                         <div className="max-w-4xl mx-auto">
                             <div className="prose prose-lg max-w-none">
                                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                                    Na <strong>Chaveiro Serralheiro</strong>, somos apaixonados por madeira e pelo conforto que ela proporciona a qualquer ambiente. Oferecemos serviços especializados de instalação e reparação de pavimentos em madeira em toda a região de Lisboa.
+                                    Na <strong>PORTICHAVES</strong>, somos apaixonados por madeira e pelo conforto que ela proporciona a qualquer ambiente. Oferecemos serviços especializados de instalação e reparação de pavimentos em madeira em toda a região de Portimão.
                                 </p>
                                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
                                     Seja pavimento flutuante, madeira maciça, parquet ou deck exterior, garantimos uma aplicação perfeita e acabamentos de alta qualidade. Trabalhamos com as melhores marcas e materiais para assegurar durabilidade e resistência.

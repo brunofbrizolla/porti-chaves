@@ -17,7 +17,9 @@ export default {
           'black': '#1A1A1A',
           'white': '#FFFFFF',
           'whatsapp': '#25D366',
-        }
+        },
+        'hero-yellow': '#FDC800',
+        'hero-black': '#111111',
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],
@@ -29,6 +31,17 @@ export default {
         'xl': '1.5rem',
         '2xl': '2rem',
         '3xl': '3rem',
+      },
+      animation: {
+        'bounce-slow': 'bounce 3s infinite',
+        'pulse-ring': 'pulse-ring 2s cubic-bezier(0.24, 0, 0.38, 1) infinite',
+      },
+      keyframes: {
+        'pulse-ring': {
+          '0%': { transform: 'scale(0.95)', boxShadow: '0 0 0 0 rgba(255, 204, 0, 0.7)' },
+          '70%': { transform: 'scale(1)', boxShadow: '0 0 0 10px rgba(255, 204, 0, 0)' },
+          '100%': { transform: 'scale(0.95)', boxShadow: '0 0 0 0 rgba(255, 204, 0, 0)' },
+        }
       }
     },
   },

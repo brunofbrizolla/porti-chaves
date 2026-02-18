@@ -5,6 +5,7 @@ import ServiceContactForm from '../../components/ServiceContactForm';
 
 const Home2 = () => {
     useEffect(() => {
+        document.title = 'PORTICHAVES - Serviços 24h em Portimão';
         window.scrollTo(0, 0);
     }, []);
 
@@ -56,19 +57,13 @@ const Home2 = () => {
     }, [currentSlide, itemsPerView, totalSlides]);
 
     // --- Content Data from Home 1 ---
-    const heroContent = {
-        title: <>Chaveiro Serralheiro <br /> <span className="text-segredo-yellow relative">24 Horas<svg className="absolute w-full h-3 -bottom-1 left-0 text-segredo-yellow opacity-30" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0 5 Q 50 10 100 5 L 100 0 Q 50 5 0 0 Z" fill="currentColor" /></svg></span></>,
-        subtitle: "Serviço de abertura de portas e mudança de fechaduras 24h. Segurança e rapidez onde você precisa.",
-        description: "Especialistas em chaves, fechaduras e sistemas de segurança em Lisboa. Chegamos em 30 minutos.",
-        ctaPreferred: "Ligar Agora",
-        ctaSecondary: "Nossos Serviços"
-    };
+
 
     const services = [
         {
             id: 1,
             title: 'Abertura de Portas',
-            description: 'Serviço de urgência 24h para abertura de portas trancadas ou batidas, sem danificar a porta.',
+            description: 'Especialistas em abertura de portas blindadas e simples em Portimão. Serviço de piquete 24 horas para situações de chaves perdidas, portas trancadas ou batidas. Utilizamos métodos não destrutivos que preservam a sua fechadura e porta. Chegamos em 20 minutos a qualquer zona de Portimão, Alvor e arredores.',
             link: '/abertura-portas',
             icon: 'ri-door-lock-line',
             image: '/images/chave_na_porta_horizontal.webp'
@@ -76,7 +71,7 @@ const Home2 = () => {
         {
             id: 2,
             title: 'Troca de Fechaduras',
-            description: 'Instalação de fechaduras de todas as marcas. Aumente a segurança com cilindros anti-gazua.',
+            description: 'Substituição e montagem de fechaduras de todas as marcas (Dierre, Fichet, Cisa, etc.). Instale cilindros de alta segurança anti-gazua e anti-furo para proteger a sua casa ou empresa. Serviço rápido de troca de segredos em caso de perda ou roubo de chaves, garantindo a proteção imediata do seu imóvel.',
             link: '/mudanca-fechaduras',
             icon: 'ri-lock-password-line',
             image: '/images/door_handle_image.webp'
@@ -84,23 +79,23 @@ const Home2 = () => {
         {
             id: 3,
             title: 'Reparação de Fechaduras',
-            description: 'Conserto especializado de fechaduras encravadas ou danificadas. Recuperamos a funcionalidade.',
+            description: 'A sua fechadura está encravada ou difícil de rodar? Realizamos a reparação e afinação de fechaduras e mecanismos de portas blindadas. Evite a substituição completa com a nossa manutenção especializada. Resolvemos avarias em trincos, linguetas e canhões, prolongando a vida útil da sua segurança.',
             link: '/reparacao-fechaduras',
             icon: 'ri-tools-line',
             image: '/images/reparacao_fechadura.webp'
         },
         {
             id: 4,
-            title: 'Instalação Mola',
-            description: 'Instalação e manutenção de molas hidráulicas para portas de condomínios e lojas.',
-            link: '/instalacao-mola',
-            icon: 'ri-door-open-line',
-            image: '/images/instalacao_mola_aerea_chao.webp'
+            title: 'Abertura de Carros',
+            description: 'Esqueceu a chave dentro do carro? Serviço de abertura de viaturas sem danos em Portimão. Técnicos especializados em todas as marcas e modelos de automóveis. Abertura rápida de portas e malas trancadas, sem riscar a pintura ou partir vidros. Recuperamos o acesso ao seu veículo em poucos minutos.',
+            link: '/abertura-carros',
+            icon: 'ri-car-line',
+            image: '/images/porta_carro_frontal.webp'
         },
         {
             id: 5,
             title: 'Trinco Elétrico',
-            description: 'Instalação e reparação de trincos elétricos para portões e portas. Abertura remota.',
+            description: 'Instalação, reparação e substituição de trincos elétricos para prédios, condomínios e portões comerciais. Modernize o controlo de acessos do seu edifício com sistemas fiáveis e duradouros. Compatível com intercomunicadores e vídeo-porteiros, aumentando a segurança e conveniência para todos os moradores.',
             link: '/trinco-eletricos',
             icon: 'ri-flashlight-line',
             image: '/images/trinco_eletrico.webp'
@@ -108,7 +103,7 @@ const Home2 = () => {
         {
             id: 6,
             title: 'Porta Blindada',
-            description: 'Instalação e reparação de portas blindadas. Segurança máxima para sua residência ou empresa.',
+            description: 'Comércio e assistência a portas blindadas de alta segurança. Proteja a sua residência contra intrusões com as melhores soluções do mercado. Efetuamos diagnósticos, afinações e substituição de painéis ou fechaduras em portas de segurança. O investimento certo para a tranquilidade da sua família.',
             link: '/cilindros-porta-blindada',
             icon: 'ri-shield-keyhole-line',
             image: '/images/porta_blindada_multilock.webp'
@@ -129,28 +124,28 @@ const Home2 = () => {
         {
             icon: 'ri-map-pin-user-line',
             title: 'Chegada Rápida',
-            description: 'Equipas móveis em Lisboa, Cascais, Sintra e Margem Sul para uma resposta rápida.'
+            description: 'Equipas móveis em Portimão, Alvor, Praia da Rocha e arredores para uma resposta rápida.'
         }
     ];
 
     const testimonials = [
         {
             name: 'Carlos Mendes',
-            location: 'Lisboa',
+            location: 'Portimão',
             rating: 5,
             text: 'Fiquei trancado fora de casa à meia-noite e o técnico chegou em 20 minutos. Serviço impecável e muito rápido!',
             date: 'Há 1 semana'
         },
         {
             name: 'Ana Sofia',
-            location: 'Cascais',
+            location: 'Alvor',
             rating: 5,
             text: 'Mudei a fechadura da minha loja e senti-me muito mais segura com a recomendação que me deram. Recomendo!',
             date: 'Há 1 mês'
         },
         {
             name: 'Pedro Ferreira',
-            location: 'Almada',
+            location: 'Mexilhoeira Grande',
             rating: 5,
             text: 'Profissionais de confiança. Abriram o meu cofre que tinha avariado sem estragar nada. Muito obrigado.',
             date: 'Há 3 semanas'
@@ -159,40 +154,78 @@ const Home2 = () => {
 
     return (
         <div className="min-h-screen bg-white font-sans text-gray-900">
-            {/* 1. Hero Section - VoltsFlow Layout / Home 1 Content */}
-            <section className="relative pt-24 pb-20 lg:pt-28 lg:pb-32 overflow-hidden">
+            {/* 1. Hero Section - Dark Theme Remodel (Compact) */}
+            <section className="relative bg-[#111111] text-white pt-24 pb-12 lg:pt-32 lg:pb-20 overflow-hidden min-h-[80vh] lg:h-screen lg:max-h-[900px] flex items-center">
                 <div className="container mx-auto px-6 lg:px-12">
-                    <div className="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                    <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-16">
+
+                        {/* Left Content */}
                         <div className="lg:w-1/2 z-10">
-
-                            <h1 className="text-3xl md:text-5xl lg:text-7xl font-bold leading-tight mb-6 md:mb-8 text-segredo-black">
-                                {heroContent.title}
+                            <h1 className="text-3xl md:text-4xl lg:text-5xl font-sans font-bold leading-tight mb-4">
+                                Preso do lado de fora?<br />
+                                Perdeu a chave do<br />
+                                carro? <span className="text-[#FDC800]">Resolvemos<br />AGORA em Portimão!</span>
                             </h1>
-                            <p className="text-base md:text-lg text-gray-600 mb-8 md:mb-10 max-w-lg leading-relaxed">
-                                {heroContent.subtitle}
-                            </p>
-                            <div className="flex flex-col sm:flex-row gap-4">
-                                <a href="tel:+351965715768" className="px-6 py-3 md:px-8 md:py-4 bg-segredo-yellow text-segredo-black font-bold uppercase tracking-widest text-xs md:text-sm hover:bg-segredo-yellow-hover transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 text-center rounded-sm flex items-center justify-center gap-2">
-                                    <i className="ri-phone-fill text-lg"></i>
-                                    {heroContent.ctaPreferred}
-                                </a>
-                                <Link to="/servicos" className="px-6 py-3 md:px-8 md:py-4 bg-white border-2 border-gray-100 text-segredo-black font-bold uppercase tracking-widest text-xs md:text-sm hover:border-segredo-yellow hover:text-segredo-yellow transition-all shadow-sm hover:shadow-md hover:-translate-y-1 text-center rounded-sm">
-                                    {heroContent.ctaSecondary}
-                                </Link>
-                            </div>
-                        </div>
-                        <div className="lg:w-1/2 relative">
-                            <div className="relative rounded-3xl overflow-hidden shadow-2xl">
-                                <img
-                                    src="/images/chave_na_porta_horizontal.webp"
-                                    alt="Serralheiro Profissional"
-                                    className="w-full h-full object-cover object-top transform hover:scale-105 transition-transform duration-700"
-                                    loading="eager"
-                                />
-                                <div className="absolute -bottom-10 -left-10 w-40 h-40 bg-segredo-yellow rounded-full blur-3xl opacity-30"></div>
 
+                            <p className="text-gray-300 text-base mb-6 max-w-lg leading-relaxed border-t border-gray-700 pt-4">
+                                <strong className="text-white">Mais de 20 anos</strong> destravando portas e solucionando emergências com chaveiro. <strong className="text-white">Atendimento rápido, confiável e com preço justo.</strong>
+                            </p>
+
+                            <p className="text-gray-400 text-xs mb-6 max-w-lg">
+                                Seja para abrir seu carro, casa ou fazer cópias de chaves - estamos prontos para te atender hoje mesmo.
+                            </p>
+
+                            <div className="flex flex-col sm:flex-row gap-3 items-center">
+                                <a href="tel:+351966054800" className="w-full sm:w-auto px-6 py-3 bg-[#FDC800] text-black font-bold uppercase tracking-widest text-xs hover:bg-yellow-400 transition-all shadow-[0_0_20px_rgba(253,200,0,0.3)] hover:shadow-[0_0_30px_rgba(253,200,0,0.5)] rounded-full flex items-center justify-center gap-2">
+                                    Ligar agora <i className="ri-phone-fill text-lg"></i>
+                                </a>
+
+                                <div className="flex items-center gap-2 bg-gray-800/50 px-3 py-2 rounded-lg border border-gray-700">
+                                    <div className="text-[#FDC800] text-lg">
+                                        <i className="ri-google-fill"></i>
+                                    </div>
+                                    <div className="leading-tight">
+                                        <div className="font-bold text-white text-xs">Google</div>
+                                        <div className="flex text-[#FDC800] text-[10px]">
+                                            <i className="ri-star-fill"></i>
+                                            <i className="ri-star-fill"></i>
+                                            <i className="ri-star-fill"></i>
+                                            <i className="ri-star-fill"></i>
+                                            <i className="ri-star-fill"></i>
+                                        </div>
+                                    </div>
+                                    <div className="text-gray-400 text-[10px] ml-1">Nota 5.0</div>
+                                </div>
                             </div>
                         </div>
+
+                        {/* Right Image with Background Shape */}
+                        <div className="lg:w-1/2 relative flex justify-center lg:justify-end">
+                            <div className="relative w-full max-w-[380px] aspect-[4/5]">
+                                {/* Yellow Background Shape */}
+                                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[110%] h-[110%] bg-[#FDC800] rounded-[2.5rem] rotate-6 opacity-90 z-0"></div>
+
+                                {/* Image Container */}
+                                <div className="relative z-10 w-full h-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white/5">
+                                    <img
+                                        src="/images/chave_na_porta_horizontal.webp"
+                                        alt="Serralheiro Profissional em Portimão"
+                                        className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
+                                    />
+
+                                    {/* Floating Badge 1 - Left */}
+                                    <div className="absolute top-[20%] -left-4 bg-[#111111] p-3 rounded-xl border border-gray-700 shadow-xl animate-bounce-slow">
+                                        <i className="ri-thumb-up-fill text-2xl text-[#FDC800]"></i>
+                                    </div>
+
+                                    {/* Floating Badge 2 - Right */}
+                                    <div className="absolute bottom-[20%] -right-4 bg-[#111111] p-3 rounded-xl border border-gray-700 shadow-xl animate-bounce-slow delay-700">
+                                        <i className="ri-lock-2-fill text-2xl text-[#FDC800]"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
             </section>
@@ -210,36 +243,46 @@ const Home2 = () => {
                         </Link>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {services.map((service) => (
-                            <Link key={service.id} to={service.link} className="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300">
-                                {/* Image Container */}
-                                <div className="h-64 relative overflow-hidden">
-                                    <img
-                                        src={service.image}
-                                        alt={service.title}
-                                        className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
-                                    />
-                                    <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors"></div>
+                    <div className="flex flex-col gap-24">
+                        {services.map((service, index) => (
+                            <div key={service.id} className={`flex flex-col ${index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'} items-center gap-8 lg:gap-16`}>
+                                {/* Image Side */}
+                                <div className="lg:w-1/2 relative flex justify-center">
+                                    <div className="relative w-full max-w-[400px] aspect-[4/3]">
+                                        {/* Background Shape */}
+                                        <div className={`absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[105%] h-[105%] bg-[#FDC800] rounded-[2rem] opacity-90 z-0 transform ${index % 2 === 0 ? 'rotate-3' : '-rotate-3'}`}></div>
+
+                                        {/* Image */}
+                                        <div className="relative z-10 w-full h-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+                                            <img
+                                                src={service.image}
+                                                alt={service.title}
+                                                className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
+                                            />
+                                        </div>
+
+                                        {/* Floating Icon */}
+                                        <div className={`absolute -bottom-6 ${index % 2 === 0 ? '-right-6' : '-left-6'} z-20 w-16 h-16 bg-segredo-black rounded-xl flex items-center justify-center border-4 border-white shadow-xl`}>
+                                            <i className={`${service.icon} text-3xl text-segredo-yellow`}></i>
+                                        </div>
+                                    </div>
                                 </div>
 
-                                {/* Content Container with Floating Icon */}
-                                <div className="relative px-8 pb-10 pt-12">
-                                    {/* Floating Icon Box - Black Background, White Icon */}
-                                    <div className="absolute -top-10 left-8 w-20 h-20 bg-segredo-black rounded-lg flex items-center justify-center border-4 border-white shadow-lg group-hover:bg-segredo-yellow transition-colors duration-300">
-                                        <i className={`${service.icon} text-3xl text-white group-hover:text-segredo-black transition-colors`}></i>
-                                    </div>
-
-                                    <h3 className="text-2xl font-bold mb-3 text-segredo-black group-hover:text-segredo-yellow transition-colors">{service.title}</h3>
-                                    <p className="text-gray-600 mb-6 leading-relaxed line-clamp-3">
+                                {/* Text Side */}
+                                <div className="lg:w-1/2 text-center lg:text-left">
+                                    <h3 className="text-3xl font-bold mb-4 text-segredo-black">{service.title}</h3>
+                                    <p className="text-gray-600 mb-8 leading-relaxed text-lg">
                                         {service.description}
                                     </p>
-
-                                    <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-segredo-black border-b-2 border-transparent group-hover:border-segredo-yellow pb-1 transition-all">
-                                        Saber Mais <i className="ri-arrow-right-line"></i>
-                                    </div>
+                                    <Link
+                                        to={service.link}
+                                        className="inline-flex items-center gap-3 px-8 py-3 bg-segredo-black text-white font-bold uppercase tracking-widest text-xs rounded-sm hover:bg-segredo-yellow hover:text-segredo-black transition-all group"
+                                    >
+                                        Saber Mais
+                                        <i className="ri-arrow-right-line transition-transform group-hover:translate-x-1"></i>
+                                    </Link>
                                 </div>
-                            </Link>
+                            </div>
                         ))}
                     </div>
                 </div>
@@ -254,7 +297,7 @@ const Home2 = () => {
 
                 <div className="container mx-auto px-6 lg:px-12 relative z-10">
                     <div className="text-center mb-16 max-w-3xl mx-auto">
-                        <span className="text-segredo-yellow font-bold uppercase tracking-widest text-xs mb-4 block">Por que escolher o Chaveiro Serralheiro?</span>
+                        <span className="text-segredo-yellow font-bold uppercase tracking-widest text-xs mb-4 block">Por que escolher a PORTICHAVES?</span>
                         <h2 className="text-4xl lg:text-5xl font-bold mb-6">Compromisso com sua Segurança</h2>
                     </div>
 
@@ -398,7 +441,7 @@ const Home2 = () => {
                     </p>
                     <div className="flex flex-col sm:flex-row justify-center gap-4">
                         <a
-                            href="https://wa.me/351965715768?text=Olá,%20preciso%20de%20ajuda%20urgente"
+                            href="https://wa.me/351966054800?text=Olá,%20preciso%20de%20ajuda%20urgente"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="px-10 py-5 bg-[#25D366] text-white font-bold uppercase tracking-widest text-sm hover:bg-[#128C7E] transition-all shadow-xl hover:-translate-y-1 rounded-sm flex items-center justify-center gap-2"

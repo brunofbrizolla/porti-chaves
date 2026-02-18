@@ -3,15 +3,15 @@ import ServiceContactForm from '../../components/ServiceContactForm';
 
 export default function MoveisMedidaPage() {
     useEffect(() => {
-        document.title = 'Móveis por Medida em Lisboa | Chaveiro Serralheiro';
+        document.title = 'Móveis por Medida em Portimão | PORTICHAVES';
 
         const metaDescription = document.querySelector('meta[name="description"]');
         if (metaDescription) {
-            metaDescription.setAttribute('content', 'Fabrico de móveis por medida em Lisboa. Criamos cozinhas, roupeiros e mobiliário personalizado de alta qualidade.');
+            metaDescription.setAttribute('content', 'Fabrico de móveis por medida em Portimão. Criamos cozinhas, roupeiros e mobiliário personalizado de alta qualidade.');
         } else {
             const meta = document.createElement('meta');
             meta.name = 'description';
-            meta.content = 'Fabrico de móveis por medida em Lisboa. Criamos cozinhas, roupeiros e mobiliário personalizado de alta qualidade.';
+            meta.content = 'Fabrico de móveis por medida em Portimão. Criamos cozinhas, roupeiros e mobiliário personalizado de alta qualidade.';
             document.head.appendChild(meta);
         }
     }, []);
@@ -19,14 +19,14 @@ export default function MoveisMedidaPage() {
     const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": "Chaveiro Serralheiro - Móveis por Medida",
+        "name": "PORTICHAVES - Móveis por Medida",
         "description": "Carpintaria de móveis por medida. Cozinhas, roupeiros, estantes e mobiliário de casa de banho.",
         "url": "https://chaveiroserralheiro.pt/moveis-medida",
-        "telephone": "+351965715768",
+        "telephone": "+351966054800",
         "email": "geral@chaveiroserralheiro.pt",
         "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Lisboa",
+            "addressLocality": "Portimão",
             "addressCountry": "PT"
         },
         "serviceType": "Carpintaria, Mobiliário"
@@ -74,7 +74,7 @@ export default function MoveisMedidaPage() {
                                 <h1 className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight px-4" style={{ textShadow: '0 2px 10px rgba(0,0,0,0.5), 0 1px 5px rgba(0,0,0,0.3)' }}>
                                     Móveis por Medida <br className="hidden md:block" />
                                     <span className="text-segredo-yellow relative inline-block">
-                                        em Lisboa
+                                        em Portimão
                                         <svg className="absolute w-full h-3 -bottom-1 left-0 text-segredo-yellow opacity-30" viewBox="0 0 100 10" preserveAspectRatio="none">
                                             <path d="M0 5 Q 50 10 100 5 L 100 0 Q 50 5 0 0 Z" fill="currentColor" />
                                         </svg>
@@ -85,7 +85,7 @@ export default function MoveisMedidaPage() {
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-4">
                                     <a
-                                        href="https://wa.me/351965715768?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20Móveis%20por%20Medida"
+                                        href="https://wa.me/351966054800?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20Móveis%20por%20Medida"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="px-6 sm:px-8 py-3 sm:py-4 bg-white text-segredo-yellow rounded-lg font-bold hover:bg-gray-50 transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-2 text-base sm:text-lg shadow-xl"
@@ -95,7 +95,7 @@ export default function MoveisMedidaPage() {
                                         <span className="sm:hidden">Orçamento Grátis</span>
                                     </a>
                                     <a
-                                        href="tel:+351965715768"
+                                        href="tel:+351966054800"
                                         className="px-6 sm:px-8 py-3 sm:py-4 bg-white/10 backdrop-blur-sm text-white rounded-lg font-bold hover:bg-white/20 transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-2 border-2 border-white/30 text-base sm:text-lg"
                                     >
                                         <i className="ri-phone-line text-xl sm:text-2xl"></i>
@@ -113,7 +113,7 @@ export default function MoveisMedidaPage() {
                         <div className="max-w-4xl mx-auto">
                             <div className="prose prose-lg max-w-none">
                                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                                    Na <strong>Chaveiro Serralheiro</strong>, acreditamos que cada casa é única e merece mobiliário que se adapte perfeitamente ao seu espaço e estilo de vida. Projetamos e fabricamos móveis por medida que combinam funcionalidade, design e durabilidade.
+                                    Na <strong>PORTICHAVES</strong>, acreditamos que cada casa é única e merece mobiliário que se adapte perfeitamente ao seu espaço e estilo de vida. Projetamos e fabricamos móveis por medida que combinam funcionalidade, design e durabilidade.
                                 </p>
                                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
                                     Desde o aproveitamento de espaços difíceis até à criação da cozinha dos seus sonhos, a nossa equipa trabalha consigo para criar soluções personalizadas. Utilizamos uma vasta gama de materiais, acabamentos e acessórios para garantir que o resultado final seja exatamente o que imaginou.

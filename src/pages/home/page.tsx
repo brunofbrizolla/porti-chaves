@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import ServiceContactForm from '../../components/ServiceContactForm';
 import { Link } from 'react-router-dom';
 import { blogPosts } from '../../data/blogPosts';
@@ -24,6 +24,7 @@ export default function HomePage() {
 
   // Auto-slide for Blog
   useEffect(() => {
+    document.title = 'PORTICHAVES - Serviços 24h em Portimão';
     const interval = setInterval(() => {
       nextBlogSlide();
     }, 6000);
@@ -161,21 +162,21 @@ export default function HomePage() {
   const testimonials = [
     {
       name: 'Carlos Mendes',
-      location: 'Lisboa',
+      location: 'Portimão',
       rating: 5,
       text: 'Fiquei trancado fora de casa à meia-noite e o técnico chegou em 20 minutos. Serviço impecável e muito rápido!',
       date: 'Há 1 semana'
     },
     {
       name: 'Ana Sofia',
-      location: 'Cascais',
+      location: 'Alvor',
       rating: 5,
       text: 'Mudei a fechadura da minha loja e senti-me muito mais segura com a recomendação que me deram. Recomendo!',
       date: 'Há 1 mês'
     },
     {
       name: 'Pedro Ferreira',
-      location: 'Almada',
+      location: 'Mexilhoeira Grande',
       rating: 5,
       text: 'Profissionais de confiança. Abriram o meu cofre que tinha avariado sem estragar nada. Muito obrigado.',
       date: 'Há 3 semanas'
@@ -196,8 +197,7 @@ export default function HomePage() {
             {/* Text Content */}
             <div className="flex-1 text-left z-10">
               <h1 className="text-5xl sm:text-6xl md:text-7xl font-bold text-[#0F172A] leading-[1.1] mb-6">
-                Chaveiro <br />
-                Serralheiro
+                PORTICHAVES
               </h1>
               <div className="relative inline-block mb-8">
                 <span className="text-5xl sm:text-6xl md:text-7xl font-bold text-segredo-yellow relative z-10">
@@ -212,7 +212,7 @@ export default function HomePage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <a
-                  href="tel:+351965715768"
+                  href="tel:+351966054800"
                   className="px-10 py-5 bg-segredo-yellow text-segredo-black rounded-lg font-bold text-lg hover:bg-segredo-yellow-hover transition-all flex items-center justify-center gap-3 shadow-lg active:scale-95"
                 >
                   <i className="ri-phone-fill text-2xl"></i>
@@ -232,7 +232,7 @@ export default function HomePage() {
               <div className="relative rounded-[50px] overflow-hidden shadow-2xl transform rotate-1 hover:rotate-0 transition-all duration-700">
                 <img
                   src="/images/chave_na_porta_horizontal.webp"
-                  alt="Chaveiro Serralheiro 24 Horas"
+                  alt="PORTICHAVES 24 Horas"
                   className="w-full h-[500px] object-cover"
                 />
                 {/* Overlay Gradient */}
@@ -317,7 +317,7 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-segredo-yellow/5"></div>
         <div className="container mx-auto px-6 lg:px-12 relative z-10">
           <div className="text-center mb-24">
-            <h2 className="text-4xl md:text-5xl font-serif mb-6 tracking-tight">Por que escolher o Chaveiro Serralheiro?</h2>
+            <h2 className="text-4xl md:text-5xl font-serif mb-6 tracking-tight">Por que escolher a PORTICHAVES?</h2>
             <p className="text-xl text-gray-400 font-light max-w-2xl mx-auto">Compromisso com a sua segurança, rapidez e qualidade técnica.</p>
           </div>
 
@@ -341,7 +341,7 @@ export default function HomePage() {
                 <i className="ri-map-pin-user-line text-4xl text-segredo-yellow group-hover:text-white transition-colors duration-500"></i>
               </div>
               <h3 className="text-2xl font-serif mb-4">Chegada Rápida</h3>
-              <p className="text-gray-400 leading-relaxed font-light">Equipas móveis em Lisboa, Cascais, Sintra e Margem Sul para uma resposta rápida.</p>
+              <p className="text-gray-400 leading-relaxed font-light">Equipas móveis em Portimão, Alvor, Praia da Rocha e arredores para uma resposta rápida.</p>
             </div>
           </div>
         </div>

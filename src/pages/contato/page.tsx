@@ -11,7 +11,7 @@ export default function ContatoPage() {
   const [submitStatus, setSubmitStatus] = useState<'idle' | 'success' | 'error'>('idle');
 
   useEffect(() => {
-    document.title = 'Contactos | Chaveiro Serralheiro - 24h em Lisboa';
+    document.title = 'Contactos | PORTICHAVES - 24h em Portimão';
   }, []);
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -37,20 +37,20 @@ export default function ContatoPage() {
     {
       icon: 'ri-phone-line',
       title: 'Ligue Agora',
-      value: '965 715 768',
-      link: 'tel:+351965715768',
+      value: '966 054 800',
+      link: 'tel:+351966054800',
     },
     {
       icon: 'ri-whatsapp-line',
       title: 'WhatsApp 24h',
-      value: '965 715 768',
-      link: 'https://wa.me/351965715768',
+      value: '966 054 800',
+      link: 'https://wa.me/351966054800',
     },
     {
       icon: 'ri-mail-line',
       title: 'Email',
-      value: 'geral@chaveiroserralheiro.pt',
-      link: 'mailto:geral@chaveiroserralheiro.pt',
+      value: 'portichavesptc@hotmail.com',
+      link: 'mailto:portichavesptc@hotmail.com',
     }
   ];
 
@@ -166,7 +166,7 @@ export default function ContatoPage() {
 
               <div className="bg-gray-200 rounded-3xl overflow-hidden h-80 relative">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d49768.9!2d-9.1393!3d38.7223!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd19331a61e4f33b%3A0x400ebbde49036d0!2sLisboa%2C%20Portugal!5e0!3m2!1spt-PT!2spt!4v1643723400000!5m2!1spt-PT!2spt"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3181.714426298539!2d-8.5385637!3d37.1368944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd1b30501170757d%3A0x286f05bda3937397!2sR.%20Coronel%20Armando%20da%20Silva%20Ma%C3%A7anita%206%2C%208500-383%20Portim%C3%A3o!5e0!3m2!1spt-PT!2spt!4v1643723400000!5m2!1spt-PT!2spt"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

@@ -64,7 +64,7 @@ export default function ServiceContactForm({ compact = false }: { compact?: bool
                                             </div>
                                             <div>
                                                 <p className="text-xs text-gray-400 uppercase tracking-wider">Telefone</p>
-                                                <p className="font-bold">965 715 768</p>
+                                                <p className="font-bold">966 054 800</p>
                                             </div>
                                         </div>
 
@@ -74,7 +74,7 @@ export default function ServiceContactForm({ compact = false }: { compact?: bool
                                             </div>
                                             <div>
                                                 <p className="text-xs text-gray-400 uppercase tracking-wider">Email</p>
-                                                <p className="font-bold text-sm">geral@chaveiroserralheiro.pt</p>
+                                                <p className="font-bold text-sm">portichavesptc@hotmail.com</p>
                                             </div>
                                         </div>
 
@@ -147,7 +147,7 @@ export default function ServiceContactForm({ compact = false }: { compact?: bool
                                             onChange={handleChange}
                                             required
                                             className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-segredo-yellow/50 focus:border-segredo-yellow transition-all"
-                                            placeholder="Ex: Lisboa, Benfica..."
+                                            placeholder="Ex: Portimão, Alvor..."
                                         />
                                     </div>
                                 </div>

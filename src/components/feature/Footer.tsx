@@ -7,12 +7,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
           <div>
 
-            <h3 className="text-2xl font-serif font-bold text-white mb-6">Chaveiro Serralheiro</h3>
+            <div className="mb-6">
+              <img src="/images/logo/PTC_logo_hd.webp" alt="Portichaves Logo" className="h-12 w-auto" />
+            </div>
             <p className="text-gray-400 leading-relaxed mb-6">
-              Serviços de chaveiro e serralheiro urgente em Lisboa. Abertura de portas, mudança de fechaduras e sistemas de segurança com rapidez e profissionalismo.
+              Serviços de chaveiro e serralheiro urgente em Portimão. Abertura de portas, mudança de fechaduras e sistemas de segurança com rapidez e profissionalismo.
             </p>
             <div className="flex items-center gap-3">
-              <a href="https://www.instagram.com/reel/DR0tJC_COuy/?igsh=NXExZzlhOW1zbmc3" target="_blank" rel="noopener noreferrer" className="w-9 h-9 flex items-center justify-center bg-white/10 rounded-full hover:bg-segredo-yellow transition-colors cursor-pointer">
+              <a href="https://www.instagram.com/portichavesptc/" target="_blank" rel="noopener noreferrer" className="w-9 h-9 flex items-center justify-center bg-white/10 rounded-full hover:bg-segredo-yellow transition-colors cursor-pointer">
                 <i className="ri-instagram-line"></i>
               </a>
             </div>
@@ -33,7 +35,7 @@ export default function Footer() {
               <li><Link to="/abertura-portas" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Abertura de Portas</Link></li>
               <li><Link to="/mudanca-fechaduras" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Mudança de Fechaduras</Link></li>
               <li><Link to="/reparacao-fechaduras" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Reparação de Fechaduras</Link></li>
-              <li><Link to="/instalacao-mola" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Instalação de Molas</Link></li>
+              <li><Link to="/abertura-carros" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Abertura de Carros</Link></li>
               <li><Link to="/trinco-eletricos" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Trinco Elétrico</Link></li>
               <li><Link to="/cilindros-porta-blindada" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Portas Blindadas</Link></li>
             </ul>
@@ -44,11 +46,15 @@ export default function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-2 text-sm">
                 <i className="ri-phone-line text-segredo-yellow mt-0.5"></i>
-                <a href="tel:+351965715768" className="text-gray-400 hover:text-segredo-yellow transition-colors cursor-pointer">965 715 768</a>
+                <a href="tel:+351966054800" className="text-gray-400 hover:text-segredo-yellow transition-colors cursor-pointer">966 054 800</a>
+              </li>
+              <li className="flex items-start gap-2 text-sm">
+                <i className="ri-phone-fill text-segredo-yellow mt-0.5"></i>
+                <a href="tel:+351282457107" className="text-gray-400 hover:text-segredo-yellow transition-colors cursor-pointer">282 457 107</a>
               </li>
               <li className="flex items-start gap-2 text-sm">
                 <i className="ri-mail-line text-segredo-yellow mt-0.5"></i>
-                <a href="mailto:geral@chaveiroserralheiro.pt" className="text-gray-400 hover:text-segredo-yellow transition-colors cursor-pointer">geral@chaveiroserralheiro.pt</a>
+                <a href="mailto:portichavesptc@hotmail.com" className="text-gray-400 hover:text-segredo-yellow transition-colors cursor-pointer">portichavesptc@hotmail.com</a>
               </li>
               <li className="flex items-start gap-2 text-sm">
                 <i className="ri-time-line text-segredo-yellow mt-0.5"></i>
@@ -56,7 +62,7 @@ export default function Footer() {
               </li>
               <li className="flex items-start gap-2 text-sm">
                 <i className="ri-map-pin-line text-segredo-yellow mt-0.5"></i>
-                <span className="text-gray-400">Lisboa e Arredores</span>
+                <span className="text-gray-400">R. Coronel Armando da Silva Maçanita, Lote 6 R/C Esq. 8500-383 Portimão</span>
               </li>
             </ul>
           </div>
@@ -78,7 +84,7 @@ export default function Footer() {
 
 
           <div className="border-t border-gray-800 mt-16 pt-8 text-center text-gray-500 text-sm">
-            <p>&copy; {new Date().getFullYear()} Chaveiro Serralheiro. Todos os direitos reservados.</p>
+            <p>&copy; {new Date().getFullYear()} PORTICHAVES. Todos os direitos reservados.</p>
             <p className="mt-2 text-sm">
               Site desenvolvido por <a href="https://api.whatsapp.com/send/?phone=351938602478&text=Ol%C3%A1%2C%20tenho%20interesse%20em%20criar%20um%20site&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" className="text-segredo-yellow hover:text-white transition-colors">Foture Marketing</a>
             </p>

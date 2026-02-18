@@ -1,11 +1,16 @@
 import { Link } from 'react-router-dom';
+import { useEffect } from 'react';
 
 export default function SobrePage() {
+  useEffect(() => {
+    document.title = 'Sobre Nós | PORTICHAVES - 24h em Portimão';
+  }, []);
+
   const values = [
     {
       icon: 'ri-time-line',
       title: 'Rapidez',
-      description: 'Atendimento urgente 24h. Chegamos ao local em 30 minutos na região de Lisboa.'
+      description: 'Atendimento urgente 24h. Chegamos ao local em 30 minutos na região de Portimão.'
     },
     {
       icon: 'ri-shield-check-line',
@@ -31,7 +36,7 @@ export default function SobrePage() {
             Segurança & Confiança
           </h1>
           <p className="text-xl text-gray-500 max-w-2xl mx-auto leading-relaxed">
-            A Segredo das Chaves presta serviços profissionais de serralharia e segurança, atendendo toda a região de Lisboa com rapidez e eficiência.
+            A PORTICHAVES presta serviços profissionais de serralharia e segurança, atendendo toda a região de Portimão com rapidez e eficiência.
           </p>
         </div>
       </section>
@@ -48,7 +53,7 @@ export default function SobrePage() {
               </h2>
               <div className="w-20 h-1 bg-segredo-yellow mb-8"></div>
               <p className="text-lg text-gray-600 leading-relaxed mb-6">
-                O Chaveiro Serralheiro nasceu da vontade de oferecer um serviço de excelência em segurança residencial e comercial em Lisboa.
+                A PORTICHAVES nasceu da vontade de oferecer um serviço de excelência em segurança residencial e comercial em Portimão.
                 Com anos de experiência e formação técnica especializada, tornámo-nos uma referência na abertura de portas e instalação de fechaduras de alta segurança.
               </p>
               <div className="bg-gray-50 p-6 rounded-l-4 border-l-4 border-segredo-yellow italic text-gray-700">
@@ -94,7 +99,7 @@ export default function SobrePage() {
           </h2>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://wa.me/351965715768"
+              href="https://wa.me/351966054800"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 bg-segredo-yellow text-segredo-black px-10 py-5 rounded-full font-bold uppercase tracking-widest text-xs hover:bg-black hover:text-white transition-all shadow-lg"

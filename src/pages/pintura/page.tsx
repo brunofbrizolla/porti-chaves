@@ -3,15 +3,15 @@ import ServiceContactForm from '../../components/ServiceContactForm';
 
 export default function PinturaPage() {
   useEffect(() => {
-    document.title = 'Serviços de Pintura em Lisboa | Chaveiro Serralheiro';
+    document.title = 'Serviços de Pintura em Portimão | PORTICHAVES';
 
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute('content', 'Disponibilizamos serviços profissionais de pintura em Lisboa, tanto para interiores como para exteriores.');
+      metaDescription.setAttribute('content', 'Disponibilizamos serviços profissionais de pintura em Portimão, tanto para interiores como para exteriores.');
     } else {
       const meta = document.createElement('meta');
       meta.name = 'description';
-      meta.content = 'Disponibilizamos serviços profissionais de pintura em Lisboa, tanto para interiores como para exteriores.';
+      meta.content = 'Disponibilizamos serviços profissionais de pintura em Portimão, tanto para interiores como para exteriores.';
       document.head.appendChild(meta);
     }
   }, []);
@@ -19,14 +19,14 @@ export default function PinturaPage() {
   const structuredData = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Chaveiro Serralheiro - Serviços de Pintura",
-    "description": "Serviços de pintura em Lisboa. Pintura interior e exterior de casas, apartamentos, lojas e escritórios.",
+    "name": "PORTICHAVES - Serviços de Pintura",
+    "description": "Serviços de pintura em Portimão. Pintura interior e exterior de casas, apartamentos, lojas e escritórios.",
     "url": "https://chaveiroserralheiro.pt/pintura",
-    "telephone": "+351965715768",
+    "telephone": "+351966054800",
     "email": "geral@chaveiroserralheiro.pt",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Lisboa",
+      "addressLocality": "Portimão",
       "addressCountry": "PT"
     },
     "serviceType": "Pintura Interior e Exterior"
@@ -73,18 +73,18 @@ export default function PinturaPage() {
                 <h1 className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight px-4" style={{ textShadow: '0 2px 10px rgba(0,0,0,0.5), 0 1px 5px rgba(0,0,0,0.3)' }}>
                   Serviços de Pintura <br className="hidden md:block" />
                   <span className="text-segredo-yellow relative inline-block">
-                    em Lisboa
+                    em Portimão
                     <svg className="absolute w-full h-3 -bottom-1 left-0 text-segredo-yellow opacity-30" viewBox="0 0 100 10" preserveAspectRatio="none">
                       <path d="M0 5 Q 50 10 100 5 L 100 0 Q 50 5 0 0 Z" fill="currentColor" />
                     </svg>
                   </span>
                 </h1>
                 <p className="text-sm sm:text-base md:text-lg lg:text-xl text-white max-w-3xl mx-auto leading-relaxed mb-6 sm:mb-10 font-semibold px-4" style={{ textShadow: '0 1px 8px rgba(0,0,0,0.5), 0 1px 4px rgba(0,0,0,0.3)' }}>
-                  Disponibilizamos serviços profissionais de pintura em Lisboa, tanto para interiores como para exteriores, destinados a habitações, apartamentos, lojas, escritórios e condomínios.
+                  Disponibilizamos serviços profissionais de pintura em Portimão, tanto para interiores como para exteriores, destinados a habitações, apartamentos, lojas, escritórios e condomínios.
                 </p>
                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-4">
                   <a
-                    href="https://wa.me/351965715768?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20Serviços%20de%20Pintura"
+                    href="https://wa.me/351966054800?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20Serviços%20de%20Pintura"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="px-6 sm:px-8 py-3 sm:py-4 bg-white text-segredo-yellow rounded-lg font-bold hover:bg-gray-50 transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-2 text-base sm:text-lg shadow-xl"
@@ -94,7 +94,7 @@ export default function PinturaPage() {
                     <span className="sm:hidden">Orçamento Grátis</span>
                   </a>
                   <a
-                    href="tel:+351965715768"
+                    href="tel:+351966054800"
                     className="px-6 sm:px-8 py-3 sm:py-4 bg-white/10 backdrop-blur-sm text-white rounded-lg font-bold hover:bg-white/20 transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-2 border-2 border-white/30 text-base sm:text-lg"
                   >
                     <i className="ri-phone-line text-xl sm:text-2xl"></i>
@@ -111,16 +111,16 @@ export default function PinturaPage() {
             <div className="max-w-4xl mx-auto">
               <div className="prose prose-lg max-w-none">
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                  Disponibilizamos <strong>serviços profissionais</strong> de pintura em Lisboa, tanto para interiores como para exteriores, destinados a habitações, apartamentos, lojas, escritórios e condomínios. Um bom trabalho de pintura melhora a estética, protege as superfícies e valoriza o imóvel.
+                  Disponibilizamos <strong>serviços profissionais</strong> de pintura em Portimão, tanto para interiores como para exteriores, destinados a habitações, apartamentos, lojas, escritórios e condomínios. Um bom trabalho de pintura melhora a estética, protege as superfícies e valoriza o imóvel.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
                   Realizamos pintura de paredes, tetos, fachadas, estruturas metálicas e outros elementos, garantindo sempre uma preparação adequada das superfícies. Antes da pintura, procedemos à limpeza, correção de imperfeições, lixagem e aplicação de primários quando necessário, assegurando um acabamento uniforme e duradouro.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                  Os nossos serviços de pintura em Lisboa utilizam materiais de qualidade e técnicas adequadas a cada tipo de superfície, respeitando o espaço do cliente e mantendo o local organizado durante todo o processo.
+                  Os nossos serviços de pintura em Portimão utilizam materiais de qualidade e técnicas adequadas a cada tipo de superfície, respeitando o espaço do cliente e mantendo o local organizado durante todo o processo.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed mb-8">
-                  Atuamos em toda a região de Lisboa, cumprindo prazos e assegurando um serviço limpo, rigoroso e profissional. Se pretende renovar o aspeto do seu espaço com uma pintura bem executada, conte connosco para um resultado final de qualidade e confiança.
+                  Atuamos em toda a região de Portimão, cumprindo prazos e assegurando um serviço limpo, rigoroso e profissional. Se pretende renovar o aspeto do seu espaço com uma pintura bem executada, conte connosco para um resultado final de qualidade e confiança.
                 </p>
               </div>
 

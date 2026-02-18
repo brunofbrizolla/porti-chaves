@@ -37,18 +37,17 @@ const ChatWidget = () => {
   const inputRef = useRef<HTMLInputElement>(null);
 
   // Avatar image - Using logo or generic support avatar
-  const avatarUrl = '/images/logo/logo_chaveiro_sem_fundo.webp';
   const chatButtonImage = '/images/Atendente_chatbot_feminino.webp';
-  const whatsappNumber = '351965715768';
+  const whatsappNumber = '351966054800';
 
   useEffect(() => {
-    console.log('ChatWidget mounted - Chaveiro Serralheiro version');
+    console.log('ChatWidget mounted - PORTICHAVES version');
     if (isOpen && currentStep === 'greeting' && messages.length === 0) {
       // Initialize chat with greeting when opened for the first time
       const greetingMessage: Message = {
         id: Date.now().toString(),
         type: 'bot',
-        text: 'Olá! Sou a Marta, assistente do Chaveiro Serralheiro. Como posso ajudá-lo hoje? Para começarmos, qual é o seu nome?',
+        text: 'Olá! Sou a Marta, assistente da PORTICHAVES. Como posso ajudá-lo hoje? Para começarmos, qual é o seu nome?',
         timestamp: new Date()
       };
       setMessages([greetingMessage]);
@@ -211,7 +210,7 @@ const ChatWidget = () => {
         setIsSending(true);
         await new Promise(resolve => setTimeout(resolve, 1000));
         setIsSending(false);
-        addBotMessage('Obrigado pelas informações! A nossa equipa entrará em contacto em breve para dar seguimento ao seu pedido e agendar uma visita se necessário. Obrigado por escolher o Chaveiro Serralheiro!');
+        addBotMessage('Obrigado pelas informações! A nossa equipa entrará em contacto em breve para dar seguimento ao seu pedido e agendar uma visita se necessário. Obrigado por escolher a PORTICHAVES!');
         setCurrentStep('complete');
         break;
     }
@@ -354,7 +353,7 @@ const ChatWidget = () => {
             <div className="absolute bottom-0 right-0 w-3 h-3 bg-green-400 border-2 border-white rounded-full"></div>
           </div>
           <div>
-            <h3 className="font-bold text-lg leading-tight">Marta | Chaveiro Serralheiro</h3>
+            <h3 className="font-bold text-lg leading-tight">Marta | PORTICHAVES</h3>
             <p className="text-xs text-white/80 flex items-center gap-1">
               <span className="w-2 h-2 bg-green-400 rounded-full"></span>
               Online 24h

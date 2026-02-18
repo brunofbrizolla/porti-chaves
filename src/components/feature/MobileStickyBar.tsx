@@ -24,7 +24,7 @@ export default function MobileStickyBar() {
         >
             <div className="flex gap-3">
                 <a
-                    href="https://wa.me/351965715768"
+                    href="https://wa.me/351966054800"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex-1 bg-[#25D366] text-white py-3 rounded-xl font-bold text-center shadow-sm flex items-center justify-center gap-2 active:scale-95 transition-transform"
@@ -33,7 +33,7 @@ export default function MobileStickyBar() {
                     WhatsApp
                 </a>
                 <a
-                    href="tel:+351965715768"
+                    href="tel:+351966054800"
                     className="flex-1 bg-segredo-yellow text-segredo-black py-3 rounded-xl font-bold text-center shadow-sm flex items-center justify-center gap-2 active:scale-95 transition-transform"
                 >
                     <i className="ri-phone-fill text-xl"></i>

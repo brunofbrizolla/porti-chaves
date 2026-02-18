@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { blogPosts, type BlogPost } from '../../data/blogPosts';
+import BlogContactForm from '../../components/BlogContactForm';
 
 export default function BlogPostPage() {
     const { slug } = useParams<{ slug: string }>();
@@ -44,41 +45,86 @@ export default function BlogPostPage() {
 
     return (
         <div className="bg-white min-h-screen pt-20 font-sans text-gray-900">
-            {/* Article Header - VoltsFlow Style */}
-            <header className="pt-20 pb-12 lg:pb-20 bg-gray-50 text-center px-6">
-                <div className="container mx-auto max-w-4xl">
-                    <div className="flex items-center justify-center gap-4 text-xs font-bold uppercase tracking-widest text-gray-500 mb-6">
-                        <span className="text-segredo-yellow">{post.category}</span>
-                        <span className="w-1 h-1 bg-gray-300 rounded-full"></span>
-                        <span>{post.date}</span>
-                        <span className="w-1 h-1 bg-gray-300 rounded-full"></span>
-                        <span>{post.readTime}</span>
+            {/* Feature Layout */}
+            {post.layout === 'featured' && (
+                <>
+                    <div className="relative h-[80vh] min-h-[600px] w-full overflow-hidden">
+                        <img
+                            src={post.image}
+                            alt={post.title}
+                            className="absolute inset-0 w-full h-full object-cover"
+                        />
+                        <div className="absolute inset-0 bg-black/60"></div>
+                        <div className="absolute inset-0 flex items-center justify-center text-center px-6">
+                            <div className="max-w-4xl">
+                                <span className="inline-block bg-[#FDC800] text-black font-bold uppercase tracking-widest text-xs px-3 py-1 mb-6 rounded-sm">
+                                    {post.category}
+                                </span>
+                                <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight drop-shadow-lg">
+                                    {post.title}
+                                </h1>
+                                <div className="flex items-center justify-center gap-4 text-gray-300 text-sm font-medium uppercase tracking-widest">
+                                    <span>{post.date}</span>
+                                    <span className="w-1 h-1 bg-gray-500 rounded-full"></span>
+                                    <span>{post.readTime}</span>
+                                </div>
+                            </div>
+                        </div>
                     </div>
+                </>
+            )}
 
-                    <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-segredo-black leading-tight mb-8">
+            {/* Standard Layout */}
+            {(post.layout === 'standard' || !post.layout) && (
+                <>
+                    <header className="pt-32 pb-12 lg:pb-20 bg-gray-50 text-center px-6">
+                        <div className="container mx-auto max-w-4xl">
+                            <div className="flex items-center justify-center gap-4 text-xs font-bold uppercase tracking-widest text-gray-500 mb-6">
+                                <span className="text-segredo-yellow">{post.category}</span>
+                                <span className="w-1 h-1 bg-gray-300 rounded-full"></span>
+                                <span>{post.date}</span>
+                                <span className="w-1 h-1 bg-gray-300 rounded-full"></span>
+                                <span>{post.readTime}</span>
+                            </div>
+
+                            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-segredo-black leading-tight mb-8">
+                                {post.title}
+                            </h1>
+
+                            <div className="flex items-center justify-center gap-3">
+                                <div className="w-10 h-10 rounded-full bg-segredo-yellow/10 flex items-center justify-center text-segredo-yellow font-bold text-lg">
+                                    {post.author.charAt(0)}
+                                </div>
+                                <div className="text-left">
+                                    <p className="text-xs font-bold uppercase tracking-widest text-segredo-black">Por {post.author}</p>
+                                    <p className="text-xs text-gray-500">Especialista de Segurança</p>
+                                </div>
+                            </div>
+                        </div>
+                    </header>
+
+                    <div className="container mx-auto px-6 lg:px-12 -mt-8 mb-16 relative z-10">
+                        <img
+                            src={post.image}
+                            alt={post.title}
+                            className="w-full h-[400px] lg:h-[600px] object-cover rounded-3xl shadow-2xl"
+                        />
+                    </div>
+                </>
+            )}
+
+            {/* Minimal Layout */}
+            {post.layout === 'minimal' && (
+                <header className="pt-32 pb-12 container mx-auto px-6 lg:px-12 max-w-3xl">
+                    <span className="text-gray-400 font-bold uppercase tracking-widest text-xs mb-4 block">
+                        {post.category} — {post.date}
+                    </span>
+                    <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-8 leading-tight">
                         {post.title}
                     </h1>
-
-                    <div className="flex items-center justify-center gap-3">
-                        <div className="w-10 h-10 rounded-full bg-segredo-yellow/10 flex items-center justify-center text-segredo-yellow font-bold text-lg">
-                            {post.author.charAt(0)}
-                        </div>
-                        <div className="text-left">
-                            <p className="text-xs font-bold uppercase tracking-widest text-segredo-black">Por {post.author}</p>
-                            <p className="text-xs text-gray-500">Especialista de Segurança</p>
-                        </div>
-                    </div>
-                </div>
-            </header>
-
-            {/* Featured Image */}
-            <div className="container mx-auto px-6 lg:px-12 -mt-8 mb-16 relative z-10">
-                <img
-                    src={post.image}
-                    alt={post.title}
-                    className="w-full h-[400px] lg:h-[600px] object-cover rounded-3xl shadow-2xl"
-                />
-            </div>
+                    <div className="h-1 w-20 bg-[#FDC800] mb-12"></div>
+                </header>
+            )}
 
             {/* Article Content & Sidebar */}
             <div className="container mx-auto px-6 lg:px-12 pb-24">
@@ -110,21 +156,8 @@ export default function BlogPostPage() {
                         </div>
 
                         {/* CTA Post-Article */}
-                        <div className="mt-16 bg-segredo-black rounded-2xl p-10 text-center relative overflow-hidden">
-                            <div className="absolute top-0 right-0 w-64 h-64 bg-segredo-yellow/10 rounded-full blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
-
-                            <h3 className="text-2xl font-bold text-white mb-4 relative z-10">
-                                Precisa de ajuda com este tema?
-                            </h3>
-                            <p className="text-gray-400 mb-8 max-w-md mx-auto relative z-10">
-                                Os nossos técnicos estão disponíveis 24/7 para esclarecer dúvidas e resolver problemas de segurança.
-                            </p>
-                            <Link
-                                to="/contato"
-                                className="relative z-10 inline-flex items-center gap-2 bg-segredo-yellow text-segredo-black px-8 py-4 rounded-sm font-bold uppercase tracking-widest text-xs hover:bg-white transition-all shadow-lg hover:-translate-y-1"
-                            >
-                                Falar com Especialista
-                            </Link>
+                        <div className="mt-16">
+                            <BlogContactForm />
                         </div>
                     </article>
                 </div>

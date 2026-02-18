@@ -3,15 +3,15 @@ import ServiceContactForm from '../../components/ServiceContactForm';
 
 export default function PavimentacaoCeramicaPage() {
     useEffect(() => {
-        document.title = 'Pavimentação Cerâmica em Lisboa | Chaveiro Serralheiro';
+        document.title = 'Pavimentação Cerâmica em Portimão | PORTICHAVES';
 
         const metaDescription = document.querySelector('meta[name="description"]');
         if (metaDescription) {
-            metaDescription.setAttribute('content', 'Serviços de pavimentação cerâmica em Lisboa. Instalação de azulejos, mosaicos e pisos cerâmicos para interiores e exteriores.');
+            metaDescription.setAttribute('content', 'Serviços de pavimentação cerâmica em Portimão. Instalação de azulejos, mosaicos e pisos cerâmicos para interiores e exteriores.');
         } else {
             const meta = document.createElement('meta');
             meta.name = 'description';
-            meta.content = 'Serviços de pavimentação cerâmica em Lisboa. Instalação de azulejos, mosaicos e pisos cerâmicos para interiores e exteriores.';
+            meta.content = 'Serviços de pavimentação cerâmica em Portimão. Instalação de azulejos, mosaicos e pisos cerâmicos para interiores e exteriores.';
             document.head.appendChild(meta);
         }
     }, []);
@@ -19,14 +19,14 @@ export default function PavimentacaoCeramicaPage() {
     const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": "Chaveiro Serralheiro - Pavimentação Cerâmica",
-        "description": "Instalação profissional de pavimentos cerâmicos e azulejos em Lisboa.",
+        "name": "PORTICHAVES - Pavimentação Cerâmica",
+        "description": "Instalação profissional de pavimentos cerâmicos e azulejos em Portimão.",
         "url": "https://chaveiroserralheiro.pt/pavimentacao-ceramica",
-        "telephone": "+351965715768",
+        "telephone": "+351966054800",
         "email": "geral@chaveiroserralheiro.pt",
         "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Lisboa",
+            "addressLocality": "Portimão",
             "addressCountry": "PT"
         },
         "serviceType": "Construção, Pavimentos"
@@ -74,7 +74,7 @@ export default function PavimentacaoCeramicaPage() {
                                 <h1 className="text-2xl sm:text-3xl md:text-5xl lg:text-6xl font-bold text-white mb-4 sm:mb-6 leading-tight px-4" style={{ textShadow: '0 2px 10px rgba(0,0,0,0.5), 0 1px 5px rgba(0,0,0,0.3)' }}>
                                     Pavimentação Cerâmica <br className="hidden md:block" />
                                     <span className="text-segredo-yellow relative inline-block">
-                                        em Lisboa
+                                        em Portimão
                                         <svg className="absolute w-full h-3 -bottom-1 left-0 text-segredo-yellow opacity-30" viewBox="0 0 100 10" preserveAspectRatio="none">
                                             <path d="M0 5 Q 50 10 100 5 L 100 0 Q 50 5 0 0 Z" fill="currentColor" />
                                         </svg>
@@ -85,7 +85,7 @@ export default function PavimentacaoCeramicaPage() {
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center px-4">
                                     <a
-                                        href="https://wa.me/351965715768?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20Pavimentação%20Cerâmica"
+                                        href="https://wa.me/351966054800?text=Olá,%20gostaria%20de%20um%20orçamento%20para%20Pavimentação%20Cerâmica"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="px-6 sm:px-8 py-3 sm:py-4 bg-white text-segredo-yellow rounded-lg font-bold hover:bg-gray-50 transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-2 text-base sm:text-lg shadow-xl"
@@ -95,7 +95,7 @@ export default function PavimentacaoCeramicaPage() {
                                         <span className="sm:hidden">Orçamento Grátis</span>
                                     </a>
                                     <a
-                                        href="tel:+351965715768"
+                                        href="tel:+351966054800"
                                         className="px-6 sm:px-8 py-3 sm:py-4 bg-white/10 backdrop-blur-sm text-white rounded-lg font-bold hover:bg-white/20 transition-all cursor-pointer whitespace-nowrap flex items-center justify-center gap-2 border-2 border-white/30 text-base sm:text-lg"
                                     >
                                         <i className="ri-phone-line text-xl sm:text-2xl"></i>
@@ -113,7 +113,7 @@ export default function PavimentacaoCeramicaPage() {
                         <div className="max-w-4xl mx-auto">
                             <div className="prose prose-lg max-w-none">
                                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
-                                    A <strong>Chaveiro Serralheiro</strong> oferece serviços completos de pavimentação cerâmica e revestimento de paredes. A cerâmica é uma escolha ideal para cozinhas, casas de banho e áreas de tráfego intenso, combinando durabilidade com facilidade de limpeza.
+                                    A <strong>PORTICHAVES</strong> oferece serviços completos de pavimentação cerâmica e revestimento de paredes. A cerâmica é uma escolha ideal para cozinhas, casas de banho e áreas de tráfego intenso, combinando durabilidade com facilidade de limpeza.
                                 </p>
                                 <p className="text-lg text-gray-700 leading-relaxed mb-6">
                                     Realizamos a aplicação de todo o tipo de ladrilhos, azulejos e mosaicos, garantindo o nivelamento perfeito e juntas uniformes. A nossa equipa tem experiência em trabalhar com diversos formatos e padrões, desde os clássicos aos mais modernos.

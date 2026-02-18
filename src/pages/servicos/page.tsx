@@ -159,11 +159,11 @@ export default function ServicosPage() {
               Pedir Orçamento Grátis
             </Link>
             <a
-              href="tel:+351965715768"
+              href="tel:+351966054800"
               className="inline-flex items-center justify-center gap-2 bg-transparent border border-gray-700 text-white px-10 py-5 rounded-full font-bold uppercase tracking-widest text-xs hover:bg-white hover:text-black hover:border-white transition-all transform hover:-translate-y-1"
             >
               <i className="ri-phone-line"></i>
-              Ligar: 965 715 768
+              Ligar: 966 054 800
             </a>
           </div>
         </div>
