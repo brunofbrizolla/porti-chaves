@@ -1,44 +1,7 @@
 import { useState } from 'react';
 
 export default function ServiceContactForm({ compact = false }: { compact?: boolean }) {
-    const [formData, setFormData] = useState({
-        name: '',
-        email: '',
-        phone: '',
-        location: '',
-        message: ''
-    });
-    const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
-
-    const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-        const { name, value } = e.target;
-        setFormData(prev => ({ ...prev, [name]: value }));
-    };
-
-    const handleSubmit = async (e: React.FormEvent) => {
-        e.preventDefault();
-        setStatus('sending');
-
-        // Simulate sending for now or use EmailJS logic here
-        // const serviceId = 'YOUR_SERVICE_ID';
-        // const templateId = 'YOUR_TEMPLATE_ID';
-        // const publicKey = 'YOUR_PUBLIC_KEY';
-
-        try {
-            // Simulation delay
-            await new Promise(resolve => setTimeout(resolve, 1500));
-
-            // In a real implementation:
-            // await emailjs.send(serviceId, templateId, formData, publicKey);
-
-            setStatus('success');
-            setFormData({ name: '', email: '', phone: '', location: '', message: '' });
-            setTimeout(() => setStatus('idle'), 5000);
-        } catch (error) {
-            setStatus('error');
-            setTimeout(() => setStatus('idle'), 5000);
-        }
-    };
+    // Native form submission via FormSubmit.co - no state needed for basic implementation
 
     return (
         <section className="py-24 bg-white" id="contact-form-section">
@@ -93,121 +56,90 @@ export default function ServiceContactForm({ compact = false }: { compact?: bool
                         )}
 
                         <div className={`${compact ? 'w-full' : 'lg:w-3/5'} p-10`}>
-                            <form onSubmit={handleSubmit} className="space-y-6">
-                                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div className={`${compact ? 'w-full' : 'lg:w-3/5'} p-10`}>
+                                <form action="https://formsubmit.co/portichavesptc@hotmail.com" method="POST" className="space-y-6">
+                                    <input type="hidden" name="_subject" value="Novo Pedido de Orçamento - Portichaves" />
+                                    <input type="hidden" name="_captcha" value="false" />
+                                    <input type="hidden" name="_next" value="https://portichaves.pt/obrigado" />
+                                    <input type="hidden" name="_template" value="table" />
+
+                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                        <div>
+                                            <label htmlFor="name" className="block text-sm font-bold text-gray-700 mb-2">Nome Completo</label>
+                                            <input
+                                                type="text"
+                                                id="name"
+                                                name="name"
+                                                required
+                                                className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-segredo-yellow/50 focus:border-segredo-yellow transition-all"
+                                                placeholder="Seu nome"
+                                            />
+                                        </div>
+                                        <div>
+                                            <label htmlFor="phone" className="block text-sm font-bold text-gray-700 mb-2">Telemóvel</label>
+                                            <input
+                                                type="tel"
+                                                id="phone"
+                                                name="phone"
+                                                required
+                                                className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-segredo-yellow/50 focus:border-segredo-yellow transition-all"
+                                                placeholder="Seu contacto"
+                                            />
+                                        </div>
+                                    </div>
+
+                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                        <div>
+                                            <label htmlFor="email" className="block text-sm font-bold text-gray-700 mb-2">Email</label>
+                                            <input
+                                                type="email"
+                                                id="email"
+                                                name="email"
+                                                required
+                                                className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-segredo-yellow/50 focus:border-segredo-yellow transition-all"
+                                                placeholder="seu@email.com"
+                                            />
+                                        </div>
+                                        <div>
+                                            <label htmlFor="location" className="block text-sm font-bold text-gray-700 mb-2">Localidade</label>
+                                            <input
+                                                type="text"
+                                                id="location"
+                                                name="location"
+                                                required
+                                                className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-segredo-yellow/50 focus:border-segredo-yellow transition-all"
+                                                placeholder="Ex: Portimão, Alvor..."
+                                            />
+                                        </div>
+                                    </div>
+
                                     <div>
-                                        <label htmlFor="name" className="block text-sm font-bold text-gray-700 mb-2">Nome Completo</label>
-                                        <input
-                                            type="text"
-                                            id="name"
-                                            name="name"
-                                            value={formData.name}
-                                            onChange={handleChange}
+                                        <label htmlFor="message" className="block text-sm font-bold text-gray-700 mb-2">
+                                            Mensagem <span className="text-gray-400 font-normal text-xs">(Max. 300 caracteres)</span>
+                                        </label>
+                                        <textarea
+                                            id="message"
+                                            name="message"
                                             required
-                                            className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-segredo-yellow/50 focus:border-segredo-yellow transition-all"
-                                            placeholder="Seu nome"
-                                        />
+                                            maxLength={300}
+                                            rows={4}
+                                            className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-segredo-yellow/50 focus:border-segredo-yellow transition-all resize-none"
+                                            placeholder="Descreva o seu problema..."
+                                        ></textarea>
                                     </div>
-                                    <div>
-                                        <label htmlFor="phone" className="block text-sm font-bold text-gray-700 mb-2">Telemóvel</label>
-                                        <input
-                                            type="tel"
-                                            id="phone"
-                                            name="phone"
-                                            value={formData.phone}
-                                            onChange={handleChange}
-                                            required
-                                            className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-segredo-yellow/50 focus:border-segredo-yellow transition-all"
-                                            placeholder="Seu contacto"
-                                        />
-                                    </div>
-                                </div>
 
-                                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                                    <div>
-                                        <label htmlFor="email" className="block text-sm font-bold text-gray-700 mb-2">Email</label>
-                                        <input
-                                            type="email"
-                                            id="email"
-                                            name="email"
-                                            value={formData.email}
-                                            onChange={handleChange}
-                                            required
-                                            className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-segredo-yellow/50 focus:border-segredo-yellow transition-all"
-                                            placeholder="seu@email.com"
-                                        />
-                                    </div>
-                                    <div>
-                                        <label htmlFor="location" className="block text-sm font-bold text-gray-700 mb-2">Localidade</label>
-                                        <input
-                                            type="text"
-                                            id="location"
-                                            name="location"
-                                            value={formData.location}
-                                            onChange={handleChange}
-                                            required
-                                            className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-segredo-yellow/50 focus:border-segredo-yellow transition-all"
-                                            placeholder="Ex: Portimão, Alvor..."
-                                        />
-                                    </div>
-                                </div>
-
-                                <div>
-                                    <label htmlFor="message" className="block text-sm font-bold text-gray-700 mb-2">
-                                        Mensagem <span className="text-gray-400 font-normal text-xs">(Max. 300 caracteres)</span>
-                                    </label>
-                                    <textarea
-                                        id="message"
-                                        name="message"
-                                        value={formData.message}
-                                        onChange={handleChange}
-                                        required
-                                        maxLength={300}
-                                        rows={4}
-                                        className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-segredo-yellow/50 focus:border-segredo-yellow transition-all resize-none"
-                                        placeholder="Descreva o seu problema..."
-                                    ></textarea>
-                                    <div className="text-right text-xs text-gray-400 mt-1">
-                                        {formData.message.length}/300
-                                    </div>
-                                </div>
-
-                                <button
-                                    type="submit"
-                                    disabled={status === 'sending'}
-                                    className="w-full py-4 bg-segredo-black text-white font-bold uppercase tracking-widest hover:bg-segredo-yellow hover:text-segredo-black transition-all rounded-lg shadow-lg hover:shadow-xl hover:-translate-y-1 disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-2"
-                                >
-                                    {status === 'sending' ? (
-                                        <>
-                                            <i className="ri-loader-4-line animate-spin text-xl"></i>
-                                            Enviando...
-                                        </>
-                                    ) : (
-                                        <>
-                                            Enviar Pedido
-                                            <i className="ri-arrow-right-line"></i>
-                                        </>
-                                    )}
-                                </button>
-
-                                {status === 'success' && (
-                                    <div className="p-4 bg-green-50 border border-green-200 text-green-700 rounded-lg text-sm text-center animate-fade-in">
-                                        <i className="ri-checkbox-circle-line text-lg align-middle mr-2"></i>
-                                        Mensagem enviada com sucesso! Entraremos em contacto brevemente.
-                                    </div>
-                                )}
-
-                                {status === 'error' && (
-                                    <div className="p-4 bg-red-50 border border-red-200 text-red-700 rounded-lg text-sm text-center animate-fade-in">
-                                        <i className="ri-error-warning-line text-lg align-middle mr-2"></i>
-                                        Ocorreu um erro ao enviar. Por favor, tente novamente ou ligue-nos.
-                                    </div>
-                                )}
-                            </form>
+                                    <button
+                                        type="submit"
+                                        className="w-full py-4 bg-segredo-black text-white font-bold uppercase tracking-widest hover:bg-segredo-yellow hover:text-segredo-black transition-all rounded-lg shadow-lg hover:shadow-xl hover:-translate-y-1 flex items-center justify-center gap-2"
+                                    >
+                                        Enviar Pedido
+                                        <i className="ri-arrow-right-line"></i>
+                                    </button>
+                                </form>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>
         </section>
     );
 }

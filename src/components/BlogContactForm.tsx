@@ -1,29 +1,7 @@
 import { useState } from 'react';
 
 export default function BlogContactForm() {
-    const [formData, setFormData] = useState({
-        name: '',
-        phone: '',
-        email: '',
-        message: ''
-    });
-    const [status, setStatus] = useState<'idle' | 'sending' | 'success' | 'error'>('idle');
-
-    const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-        const { name, value } = e.target;
-        setFormData(prev => ({ ...prev, [name]: value }));
-    };
-
-    const handleSubmit = async (e: React.FormEvent) => {
-        e.preventDefault();
-        setStatus('sending');
-        // Simulate sending
-        setTimeout(() => {
-            setStatus('success');
-            setFormData({ name: '', phone: '', email: '', message: '' });
-            setTimeout(() => setStatus('idle'), 5000);
-        }, 1500);
-    };
+    // FormSubmit.co handles submission directly
 
     return (
         <section className="mt-16 bg-[#111111] rounded-3xl overflow-hidden shadow-2xl relative">
@@ -69,7 +47,12 @@ export default function BlogContactForm() {
 
                 {/* Right Side: Form */}
                 <div className="bg-white/5 backdrop-blur-sm border-l border-white/10 p-10 lg:p-16">
-                    <form onSubmit={handleSubmit} className="space-y-5">
+                    <form action="https://formsubmit.co/portichavesptc@hotmail.com" method="POST" className="space-y-5">
+                        <input type="hidden" name="_subject" value="Novo Contacto via Blog - Portichaves" />
+                        <input type="hidden" name="_captcha" value="false" />
+                        <input type="hidden" name="_next" value="https://portichaves.pt/obrigado" />
+                        <input type="hidden" name="_template" value="table" />
+
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                             <div>
                                 <label htmlFor="blog-name" className="block text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">Nome</label>
@@ -77,8 +60,6 @@ export default function BlogContactForm() {
                                     type="text"
                                     id="blog-name"
                                     name="name"
-                                    value={formData.name}
-                                    onChange={handleChange}
                                     required
                                     className="w-full bg-black/20 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-[#FDC800] focus:ring-1 focus:ring-[#FDC800] transition-colors"
                                     placeholder="Seu nome"
@@ -90,8 +71,6 @@ export default function BlogContactForm() {
                                     type="tel"
                                     id="blog-phone"
                                     name="phone"
-                                    value={formData.phone}
-                                    onChange={handleChange}
                                     required
                                     className="w-full bg-black/20 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-[#FDC800] focus:ring-1 focus:ring-[#FDC800] transition-colors"
                                     placeholder="Contacto"
@@ -105,8 +84,6 @@ export default function BlogContactForm() {
                                 type="email"
                                 id="blog-email"
                                 name="email"
-                                value={formData.email}
-                                onChange={handleChange}
                                 required
                                 className="w-full bg-black/20 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-[#FDC800] focus:ring-1 focus:ring-[#FDC800] transition-colors"
                                 placeholder="seu@email.com"
@@ -118,8 +95,6 @@ export default function BlogContactForm() {
                             <textarea
                                 id="blog-message"
                                 name="message"
-                                value={formData.message}
-                                onChange={handleChange}
                                 required
                                 rows={3}
                                 className="w-full bg-black/20 border border-white/10 rounded-lg px-4 py-3 text-white placeholder-gray-500 focus:outline-none focus:border-[#FDC800] focus:ring-1 focus:ring-[#FDC800] transition-colors resize-none"
@@ -129,28 +104,11 @@ export default function BlogContactForm() {
 
                         <button
                             type="submit"
-                            disabled={status === 'sending'}
-                            className="w-full bg-[#FDC800] text-black font-bold uppercase tracking-widest py-4 rounded-lg hover:bg-white transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-2 mt-4"
+                            className="w-full bg-[#FDC800] text-black font-bold uppercase tracking-widest py-4 rounded-lg hover:bg-white transition-all shadow-lg hover:shadow-xl hover:-translate-y-1 flex items-center justify-center gap-2 mt-4"
                         >
-                            {status === 'sending' ? (
-                                <>
-                                    <i className="ri-loader-4-line animate-spin text-xl"></i>
-                                    Enviando...
-                                </>
-                            ) : (
-                                <>
-                                    Solicitar Contacto
-                                    <i className="ri-arrow-right-line"></i>
-                                </>
-                            )}
+                            Solicitar Contacto
+                            <i className="ri-arrow-right-line"></i>
                         </button>
-
-                        {status === 'success' && (
-                            <div className="p-4 bg-green-500/10 border border-green-500/20 text-green-400 rounded-lg text-sm text-center animate-fade-in mt-4">
-                                <i className="ri-checkbox-circle-line text-lg align-middle mr-2"></i>
-                                Recebemos o seu pedido! Entraremos em contacto brevemente.
-                            </div>
-                        )}
                     </form>
                 </div>
             </div>

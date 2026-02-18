@@ -195,10 +195,36 @@ const ChatWidget = () => {
       case 'summarize_service':
         if (text === 'Sim, por favor') {
           setIsSending(true);
-          await new Promise(resolve => setTimeout(resolve, 1000));
-          setIsSending(false);
-          addBotMessage(`Excelente, ${userData.name}! Recebemos o seu pedido para "${userData.service}". A nossa equipa entrará em contacto em breve para dar seguimento ao seu orçamento.`);
-          setCurrentStep('complete');
+
+          try {
+            // Send data to FormSubmit.co via AJAX
+            await fetch("https://formsubmit.co/ajax/portichavesptc@hotmail.com", {
+              method: "POST",
+              headers: {
+                "Content-Type": "application/json",
+                "Accept": "application/json"
+              },
+              body: JSON.stringify({
+                name: userData.name,
+                phone: userData.telefone,
+                service: userData.service,
+                message: `Novo pedido de orçamento via Chatbot: ${userData.service}`,
+                _subject: `Novo Lead do Chat: ${userData.service}`,
+                _template: "table"
+              })
+            });
+
+            setIsSending(false);
+            addBotMessage(`Excelente, ${userData.name}! Recebemos o seu pedido para "${userData.service}". A nossa equipa entrará em contacto em breve para dar seguimento ao seu orçamento.`);
+            setCurrentStep('complete');
+
+          } catch (error) {
+            console.error("Erro ao enviar chat:", error);
+            setIsSending(false);
+            addBotMessage(`Ocorreu um erro técnico, ${userData.name}. Por favor, ligue-nos diretamente para o 966 054 800.`);
+            setCurrentStep('complete');
+          }
+
         } else {
           addBotMessage('Sem problemas! Se precisar de mais alguma coisa, estamos por aqui. Obrigado!');
           setCurrentStep('complete');
