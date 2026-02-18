@@ -161,13 +161,13 @@ const Home2 = () => {
 
                         {/* Left Content */}
                         <div className="lg:w-1/2 z-10">
-                            <h1 className="text-3xl md:text-4xl lg:text-5xl font-sans font-bold leading-tight mb-4">
+                            <h1 className="text-2xl md:text-3xl lg:text-5xl font-sans font-bold leading-tight mb-4">
                                 Preso do lado de fora?<br />
                                 Perdeu a chave do<br />
                                 carro? <span className="text-[#FDC800]">Resolvemos<br />AGORA em Portimão!</span>
                             </h1>
 
-                            <p className="text-gray-300 text-base mb-6 max-w-lg leading-relaxed border-t border-gray-700 pt-4">
+                            <p className="text-gray-300 text-sm md:text-base mb-6 max-w-lg leading-relaxed border-t border-gray-700 pt-4">
                                 <strong className="text-white">Mais de 20 anos</strong> destravando portas e solucionando emergências com chaveiro. <strong className="text-white">Atendimento rápido, confiável e com preço justo.</strong>
                             </p>
 
@@ -176,7 +176,7 @@ const Home2 = () => {
                             </p>
 
                             <div className="flex flex-col sm:flex-row gap-3 items-center">
-                                <a href="tel:+351966054800" className="w-full sm:w-auto px-6 py-3 bg-[#FDC800] text-black font-bold uppercase tracking-widest text-xs hover:bg-yellow-400 transition-all shadow-[0_0_20px_rgba(253,200,0,0.3)] hover:shadow-[0_0_30px_rgba(253,200,0,0.5)] rounded-full flex items-center justify-center gap-2">
+                                <a href="tel:+351966054800" className="w-full sm:w-auto px-6 py-3 bg-[#FDC800] text-black font-bold uppercase tracking-wide text-xs hover:bg-yellow-400 transition-all shadow-md hover:shadow-lg rounded-full flex items-center justify-center gap-2">
                                     Ligar agora <i className="ri-phone-fill text-lg"></i>
                                 </a>
 
@@ -276,7 +276,7 @@ const Home2 = () => {
                                     </p>
                                     <Link
                                         to={service.link}
-                                        className="inline-flex items-center gap-3 px-8 py-3 bg-segredo-black text-white font-bold uppercase tracking-widest text-xs rounded-sm hover:bg-segredo-yellow hover:text-segredo-black transition-all group"
+                                        className="inline-flex items-center gap-3 px-8 py-3 bg-segredo-black text-white font-bold uppercase tracking-wide text-xs rounded-full hover:bg-segredo-yellow hover:text-segredo-black transition-all group shadow-md hover:shadow-lg"
                                     >
                                         Saber Mais
                                         <i className="ri-arrow-right-line transition-transform group-hover:translate-x-1"></i>
