@@ -56,16 +56,16 @@ export default function ServicosPage() {
     },
     {
       id: 5,
-      title: 'Trincos Elétricos',
-      description: 'Instalação e reparação de trincos elétricos para portões e portas de prédio. Automatize a entrada com segurança.',
-      image: 'https://images.unsplash.com/photo-1558002038-1091a1661116?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      title: 'Programação de Comandos',
+      description: 'Programação de comandos de garagem e chaves automóvel. Duplicação e reparação.',
+      image: '/images/programacao-comandos.webp',
       benefits: [
-        'Compatível com intercomunicadores',
-        'Alta resistência',
-        'Instalação rápida',
-        'Segurança eletrónica'
+        'Cópias na hora',
+        'Chaves com chip',
+        'Marcas originais',
+        'Preço económico'
       ],
-      link: '/trinco-eletricos'
+      link: '/programacao-comandos'
     },
     {
       id: 6,

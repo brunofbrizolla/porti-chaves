@@ -94,11 +94,11 @@ const Home2 = () => {
         },
         {
             id: 5,
-            title: 'Trinco Elétrico',
-            description: 'Instalação, reparação e substituição de trincos elétricos para prédios, condomínios e portões comerciais. Modernize o controlo de acessos do seu edifício com sistemas fiáveis e duradouros. Compatível com intercomunicadores e vídeo-porteiros, aumentando a segurança e conveniência para todos os moradores.',
-            link: '/trinco-eletricos',
-            icon: 'ri-flashlight-line',
-            image: '/images/trinco_eletrico.webp'
+            title: 'Programação de Comandos',
+            description: 'Duplicação de comandos de garagem, portões e chaves de automóvel. Serviço rápido e compatível com 90% das marcas. Reparamos o seu comando antigo ou fornecemos um novo compatível.',
+            link: '/programacao-comandos',
+            icon: 'ri-remote-control-2-line',
+            image: '/images/porta_carro_frontal.webp'
         },
         {
             id: 6,
@@ -238,9 +238,7 @@ const Home2 = () => {
                             <span className="text-segredo-yellow font-bold uppercase tracking-widest text-xs mb-2 block">O que fazemos</span>
                             <h2 className="text-4xl font-bold text-segredo-black">Nossos Serviços</h2>
                         </div>
-                        <Link to="/servicos" className="text-segredo-black font-bold uppercase tracking-widest text-xs border-b-2 border-segredo-yellow pb-1 hover:text-segredo-yellow transition-colors">
-                            Ver todos os serviços
-                        </Link>
+
                     </div>
 
                     <div className="flex flex-col gap-24">

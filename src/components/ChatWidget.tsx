@@ -15,7 +15,7 @@ const serviceSummaries: Record<string, string> = {
   'Mudança de Fechaduras': 'Substituímos a sua fechadura antiga por modelos mais seguros e modernos. Trabalhamos com todas as marcas e oferecemos soluções anti-gazua e anti-furo.',
   'Reparação de Fechaduras': 'Reparamos fechaduras encravadas ou com mau funcionamento. Uma solução económica para recuperar a segurança da sua porta sem necessidade de substituição total.',
   'Instalação Mola': 'Instalação e afinação de molas de porta (mola aérea ou de pavimento) para garantir o fecho suave e controlado, ideal para condomínios e lojas.',
-  'Trinco Elétrico': 'Instalação e reparação de trincos elétricos para controlo de acesso remoto. Compatível com a maioria dos sistemas de intercomunicadores.',
+  'Programação de Comandos': 'Fazemos duplicação e programação de comandos de garagem, portões e chaves automóvel. Soluções rápidas e compatíveis com a maioria das marcas.',
   'Porta Blindada': 'Serviços especializados em portas blindadas, incluindo abertura, reparação e substituição de cilindros de alta segurança.',
   'Outro': 'Temos uma equipa versátil pronta para qualquer desafio em serralharia e segurança. Diga-nos o que precisa e encontraremos a solução ideal.'
 };
@@ -147,7 +147,7 @@ const ChatWidget = () => {
     'Mudança de Fechaduras',
     'Reparação de Fechaduras',
     'Instalação Mola',
-    'Trinco Elétrico',
+    'Programação de Comandos',
     'Porta Blindada',
     'Outro'
   ];

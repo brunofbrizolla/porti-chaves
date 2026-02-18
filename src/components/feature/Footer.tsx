@@ -36,7 +36,7 @@ export default function Footer() {
               <li><Link to="/mudanca-fechaduras" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Mudança de Fechaduras</Link></li>
               <li><Link to="/reparacao-fechaduras" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Reparação de Fechaduras</Link></li>
               <li><Link to="/abertura-carros" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Abertura de Carros</Link></li>
-              <li><Link to="/trinco-eletricos" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Trinco Elétrico</Link></li>
+              <li><Link to="/programacao-comandos" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Programação de Comandos</Link></li>
               <li><Link to="/cilindros-porta-blindada" className="text-gray-400 hover:text-segredo-yellow transition-colors text-sm cursor-pointer">Portas Blindadas</Link></li>
             </ul>
           </div>

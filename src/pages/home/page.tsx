@@ -117,23 +117,23 @@ export default function HomePage() {
     },
     {
       id: 5,
-      title: 'Trinco Elétrico',
-      description: 'Instalação e reparação de trincos elétricos para portões e portas de entrada. Abertura remota.',
-      image: '/images/trinco-eletrico.jpg',
+      title: 'Programação de Comandos',
+      description: 'Duplicação de comandos de garagem e chaves automóvel. Soluções rápidas e compatíveis com a maioria das marcas.',
+      image: '/images/programacao-comandos.webp',
       benefits: [
-        'Conveniência na abertura',
-        'Segurança acrescida',
-        'Compatível com intercomunicadores',
-        'Resistência e durabilidade'
+        'Cópias na hora',
+        'Chaves com chip',
+        'Comandos garagem',
+        'Preço económico'
       ],
       features: [
-        'Trincos de embutir',
-        'Trincos de sobrepor',
-        'Sistemas 12V/24V',
-        'Memória mecânica'
+        'Programação automóvel',
+        'Comandos portão',
+        'Substituição pilhas',
+        'Reparação carcaças'
       ],
-      link: '/trinco-eletricos',
-      icon: 'ri-flashlight-line'
+      link: '/programacao-comandos',
+      icon: 'ri-remote-control-2-line'
     },
     {
       id: 6,

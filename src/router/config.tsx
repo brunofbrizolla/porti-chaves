@@ -16,7 +16,7 @@ const AberturaPortasPage = lazy(() => import('../pages/abertura-portas/page'));
 const MudancaFechadurasPage = lazy(() => import('../pages/mudanca-fechaduras/page'));
 const ReparacaoFechadurasPage = lazy(() => import('../pages/reparacao-fechaduras/page'));
 const AberturaCarrosPage = lazy(() => import('../pages/abertura-carros/page'));
-const TrincoEletricosPage = lazy(() => import('../pages/trinco-eletricos/page'));
+const ProgramacaoComandosPage = lazy(() => import('../pages/programacao-comandos/page'));
 const CilindrosPortaBlindadaPage = lazy(() => import('../pages/cilindros-porta-blindada/page'));
 
 // ...
@@ -69,8 +69,8 @@ const routes: RouteObject[] = [
     element: <AberturaCarrosPage />,
   },
   {
-    path: '/trinco-eletricos',
-    element: <TrincoEletricosPage />,
+    path: '/programacao-comandos',
+    element: <ProgramacaoComandosPage />,
   },
   {
     path: '/cilindros-porta-blindada',

@@ -25,7 +25,7 @@ export default function Header() {
     { path: '/mudanca-fechaduras', label: 'Troca de Fechaduras' },
     { path: '/reparacao-fechaduras', label: 'Reparação de Fechaduras' },
     { path: '/abertura-carros', label: 'Abertura de Carros' },
-    { path: '/trinco-eletricos', label: 'Trinco Elétrico' },
+    { path: '/programacao-comandos', label: 'Programação de Comandos' },
     { path: '/cilindros-porta-blindada', label: 'Porta Blindada' },
   ];
 
