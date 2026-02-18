@@ -79,7 +79,7 @@ export default function MudancaFechadurasPage() {
                                 {/* Image Container */}
                                 <div className="relative z-10 w-full h-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white/5">
                                     <img
-                                        src="/images/mudanca_fechaduras.webp"
+                                        src="/images/reparacao_fechadura.webp"
                                         alt="Mudança de Fechaduras em Portimão"
                                         className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                                     />

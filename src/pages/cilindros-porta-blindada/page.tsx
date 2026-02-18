@@ -109,7 +109,7 @@ export default function CilindrosPortaBlindadaPage() {
                                 {/* Image Container */}
                                 <div className="relative z-10 w-full h-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white/5">
                                     <img
-                                        src="/images/cilindro_seguranca.webp"
+                                        src="/images/porta_blindada_multilock.webp"
                                         alt="Cilindros de Segurança em Portimão"
                                         className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
                                     />
